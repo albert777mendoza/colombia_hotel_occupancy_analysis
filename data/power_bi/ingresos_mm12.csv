@@ -1,0 +1,1197 @@
+﻿fecha;anio;mes_num;pandemia;valor;region;indicador;mm12;bajo_2019
+2019-01-01;2019;1;0;101,66425883;Amazonía;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;76,109349126;Amazonía;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;74,487364757;Amazonía;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;78,97590547;Amazonía;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;83,012022748;Amazonía;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;94,341002192;Amazonía;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;124,37407105;Amazonía;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;112,5828682;Amazonía;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;107,998381;Amazonía;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;115,44136749;Amazonía;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;111,5841684;Amazonía;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;119,42924075;Amazonía;ingresos_totales_reales;100,00000000108334;False
+2020-01-01;2020;1;0;115,83558178;Amazonía;ingresos_totales_reales;101,18094358025002;False
+2020-02-01;2020;2;0;80,358693144;Amazonía;ingresos_totales_reales;101,53505558175;False
+2020-03-01;2020;3;1;37,06345935;Amazonía;ingresos_totales_reales;98,41639679783331;True
+2020-04-01;2020;4;1;3,5114320335;Amazonía;ingresos_totales_reales;92,127690678125;True
+2020-05-01;2020;5;1;4,0115874221;Amazonía;ingresos_totales_reales;85,54432106763333;True
+2020-06-01;2020;6;1;7,0424945907;Amazonía;ingresos_totales_reales;78,26944543419167;True
+2020-07-01;2020;7;1;11,333605775;Amazonía;ingresos_totales_reales;68,849406661275;True
+2020-08-01;2020;8;1;12,217702116;Amazonía;ingresos_totales_reales;60,48564282094167;True
+2020-09-01;2020;9;1;14,717800087;Amazonía;ingresos_totales_reales;52,71226107819167;True
+2020-10-01;2020;10;1;17,028259095;Amazonía;ingresos_totales_reales;44,51116871194167;True
+2020-11-01;2020;11;1;20,460704248;Amazonía;ingresos_totales_reales;36,917546699275;True
+2020-12-01;2020;12;1;25,075720024;Amazonía;ingresos_totales_reales;29,05475330544167;True
+2021-01-01;2021;1;1;33,82184991;Amazonía;ingresos_totales_reales;22,220275649608336;True
+2021-02-01;2021;2;1;17,828539242;Amazonía;ingresos_totales_reales;17,00942949110833;True
+2021-03-01;2021;3;1;18,643200661;Amazonía;ingresos_totales_reales;15,474407933691667;True
+2021-04-01;2021;4;1;18,618593459;Amazonía;ingresos_totales_reales;16,733338052483333;True
+2021-05-01;2021;5;1;16,631265846;Amazonía;ingresos_totales_reales;17,784977921141667;True
+2021-06-01;2021;6;1;24,795417629;Amazonía;ingresos_totales_reales;19,26438817433333;True
+2021-07-01;2021;7;1;47,463175775;Amazonía;ingresos_totales_reales;22,275185674333333;True
+2021-08-01;2021;8;1;65,098597474;Amazonía;ingresos_totales_reales;26,681926954166663;True
+2021-09-01;2021;9;1;61,056288732;Amazonía;ingresos_totales_reales;30,543467674583336;True
+2021-10-01;2021;10;1;77,424741128;Amazonía;ingresos_totales_reales;35,576507844;True
+2021-11-01;2021;11;1;82,117261062;Amazonía;ingresos_totales_reales;40,71455424516667;True
+2021-12-01;2021;12;1;96,455371113;Amazonía;ingresos_totales_reales;46,66285850258333;True
+2022-01-01;2022;1;0;84,333984125;Amazonía;ingresos_totales_reales;50,8722030205;True
+2022-02-01;2022;2;0;68,477825909;Amazonía;ingresos_totales_reales;55,09297690941667;True
+2022-03-01;2022;3;0;79,934734605;Amazonía;ingresos_totales_reales;60,200604738083335;True
+2022-04-01;2022;4;0;85,698550236;Amazonía;ingresos_totales_reales;65,79060113616667;True
+2022-05-01;2022;5;0;85,90403977;Amazonía;ingresos_totales_reales;71,56333229650001;True
+2022-06-01;2022;6;0;95,767618829;Amazonía;ingresos_totales_reales;77,4776823965;True
+2022-07-01;2022;7;0;104,49836526;Amazonía;ingresos_totales_reales;82,23061485358333;True
+2022-08-01;2022;8;0;99,090860151;Amazonía;ingresos_totales_reales;85,06330341;True
+2022-09-01;2022;9;0;88,764589063;Amazonía;ingresos_totales_reales;87,37232843758333;True
+2022-10-01;2022;10;0;104,18360138;Amazonía;ingresos_totales_reales;89,60223345858333;True
+2022-11-01;2022;11;0;107,68145058;Amazonía;ingresos_totales_reales;91,73258258508334;True
+2022-12-01;2022;12;0;102,00947135;Amazonía;ingresos_totales_reales;92,1954242715;True
+2023-01-01;2023;1;0;105,5790342;Amazonía;ingresos_totales_reales;93,96584511108334;True
+2023-02-01;2023;2;0;81,066517359;Amazonía;ingresos_totales_reales;95,01490273191668;True
+2023-03-01;2023;3;0;72,204324902;Amazonía;ingresos_totales_reales;94,37070192333331;True
+2023-04-01;2023;4;0;82,703455253;Amazonía;ingresos_totales_reales;94,12111067475;True
+2023-05-01;2023;5;0;76,399287576;Amazonía;ingresos_totales_reales;93,32904799191668;True
+2023-06-01;2023;6;0;86,989880845;Amazonía;ingresos_totales_reales;92,59756982658337;True
+2023-07-01;2023;7;0;109,25094283;Amazonía;ingresos_totales_reales;92,99361795741667;True
+2023-08-01;2023;8;0;102,09496107;Amazonía;ingresos_totales_reales;93,24395970066666;True
+2023-09-01;2023;9;0;90,191897856;Amazonía;ingresos_totales_reales;93,36290210008332;True
+2023-10-01;2023;10;0;89,302578987;Amazonía;ingresos_totales_reales;92,12281690066668;True
+2023-11-01;2023;11;0;98,578561018;Amazonía;ingresos_totales_reales;91,3642427705;True
+2023-12-01;2023;12;0;97,352097427;Amazonía;ingresos_totales_reales;90,97612827691668;True
+2024-01-01;2024;1;0;96,010494893;Amazonía;ingresos_totales_reales;90,17875000133334;True
+2024-02-01;2024;2;0;71,730676689;Amazonía;ingresos_totales_reales;89,40076327883334;True
+2024-03-01;2024;3;0;93,184590837;Amazonía;ingresos_totales_reales;91,14911877341666;True
+2024-04-01;2024;4;0;74,32050322;Amazonía;ingresos_totales_reales;90,45053943733332;True
+2024-05-01;2024;5;0;78,220400139;Amazonía;ingresos_totales_reales;90,60229881758332;True
+2024-06-01;2024;6;0;81,813073117;Amazonía;ingresos_totales_reales;90,17089817358334;True
+2024-07-01;2024;7;0;94,168478477;Amazonía;ingresos_totales_reales;88,91402614416666;True
+2024-08-01;2024;8;0;87,27201032;Amazonía;ingresos_totales_reales;87,67878024833334;True
+2024-09-01;2024;9;0;79,57253691;Amazonía;ingresos_totales_reales;86,79383350283335;True
+2024-10-01;2024;10;0;87,545338846;Amazonía;ingresos_totales_reales;86,64739682441666;True
+2024-11-01;2024;11;0;89,165369574;Amazonía;ingresos_totales_reales;85,86296420408333;True
+2024-12-01;2024;12;0;86,054367605;Amazonía;ingresos_totales_reales;84,92148671891667;True
+2025-01-01;2025;1;0;75,391923088;Amazonía;ingresos_totales_reales;83,20327240183333;True
+2025-02-01;2025;2;0;59,469363347;Amazonía;ingresos_totales_reales;82,18149629;True
+2025-03-01;2025;3;0;65,55349978;Amazonía;ingresos_totales_reales;79,87890536858333;True
+2025-04-01;2025;4;0;64,456541461;Amazonía;ingresos_totales_reales;79,05690855533334;True
+2025-05-01;2025;5;0;57,411023126;Amazonía;ingresos_totales_reales;77,32279380425;True
+2025-06-01;2025;6;0;68,753071257;Amazonía;ingresos_totales_reales;76,23446031591666;True
+2025-07-01;2025;7;0;77,593016234;Amazonía;ingresos_totales_reales;74,85317179566667;True
+2025-08-01;2025;8;0;79,78268133;Amazonía;ingresos_totales_reales;74,2290610465;True
+2025-09-01;2025;9;0;64,177231046;Amazonía;ingresos_totales_reales;72,94611889116668;True
+2025-10-01;2025;10;0;82,913649259;Amazonía;ingresos_totales_reales;72,56014475891666;True
+2025-11-01;2025;11;0;77,866807258;Amazonía;ingresos_totales_reales;71,61859789924999;True
+2025-12-01;2025;12;0;82,608688894;Amazonía;ingresos_totales_reales;71,33145800666667;True
+2026-01-01;2026;1;0;78,786431818;Amazonía;ingresos_totales_reales;71,61433373416666;True
+2026-02-01;2026;2;0;56,57616645;Amazonía;ingresos_totales_reales;71,37323399275;True
+2026-03-01;2026;3;0;68,694337257;Amazonía;ingresos_totales_reales;71,63497044916666;True
+2026-04-01;2026;4;0;57,074324002;Amazonía;ingresos_totales_reales;71,01978566091667;True
+2026-05-01;2026;5;0;68,077549218;Amazonía;ingresos_totales_reales;71,90866283525;True
+2026-06-01;2026;6;0;71,841581563;Amazonía;ingresos_totales_reales;72,16603869408334;True
+2026-07-01;2026;7;0;86,062792968;Amazonía;ingresos_totales_reales;72,87185342191667;True
+2026-08-01;2026;8;0;80,176064489;Amazonía;ingresos_totales_reales;72,90463535183333;True
+2019-01-01;2019;1;0;92,288827732;Antioquia;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;87,309746808;Antioquia;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;94,48425196;Antioquia;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;85,913019968;Antioquia;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;94,587757093;Antioquia;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;97,170238365;Antioquia;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;108,93899645;Antioquia;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;117,2460656;Antioquia;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;105,88744554;Antioquia;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;100,26558896;Antioquia;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;106,76356162;Antioquia;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;109,1444999;Antioquia;ingresos_totales_reales;99,99999999966668;True
+2020-01-01;2020;1;0;101,92446491;Antioquia;ingresos_totales_reales;100,8029697645;False
+2020-02-01;2020;2;0;99,691470009;Antioquia;ingresos_totales_reales;101,83478003125;False
+2020-03-01;2020;3;1;53,968000838;Antioquia;ingresos_totales_reales;98,45842577108334;True
+2020-04-01;2020;4;1;4,6463668335;Antioquia;ingresos_totales_reales;91,68620467654166;True
+2020-05-01;2020;5;1;5,7497675022;Antioquia;ingresos_totales_reales;84,28303887730833;True
+2020-06-01;2020;6;1;8,7761051458;Antioquia;ingresos_totales_reales;76,91686110904168;True
+2020-07-01;2020;7;1;14,628556518;Antioquia;ingresos_totales_reales;69,057657781375;True
+2020-08-01;2020;8;1;13,432049807;Antioquia;ingresos_totales_reales;60,406489798625;True
+2020-09-01;2020;9;1;25,059562785;Antioquia;ingresos_totales_reales;53,67083290237501;True
+2020-10-01;2020;10;1;40,719994476;Antioquia;ingresos_totales_reales;48,708700028708336;True
+2020-11-01;2020;11;1;48,946235243;Antioquia;ingresos_totales_reales;43,890589497291664;True
+2020-12-01;2020;12;1;61,053392007;Antioquia;ingresos_totales_reales;39,882997172875;True
+2021-01-01;2021;1;1;54,053040082;Antioquia;ingresos_totales_reales;35,89371177054167;True
+2021-02-01;2021;2;1;52,325569524;Antioquia;ingresos_totales_reales;31,94655339679167;True
+2021-03-01;2021;3;1;64,502106757;Antioquia;ingresos_totales_reales;32,82439555670833;True
+2021-04-01;2021;4;1;44,58342056;Antioquia;ingresos_totales_reales;36,15248336725;True
+2021-05-01;2021;5;1;48,266644304;Antioquia;ingresos_totales_reales;39,69555643406667;True
+2021-06-01;2021;6;1;62,866731101;Antioquia;ingresos_totales_reales;44,203108597;True
+2021-07-01;2021;7;1;87,86758995;Antioquia;ingresos_totales_reales;50,306361383;True
+2021-08-01;2021;8;1;91,503054418;Antioquia;ingresos_totales_reales;56,81227843391667;True
+2021-09-01;2021;9;1;91,55207382;Antioquia;ingresos_totales_reales;62,35332102016667;True
+2021-10-01;2021;10;1;100,63037616;Antioquia;ingresos_totales_reales;67,34585282716667;True
+2021-11-01;2021;11;1;108,61543852;Antioquia;ingresos_totales_reales;72,31828643358334;True
+2021-12-01;2021;12;1;119,46572202;Antioquia;ingresos_totales_reales;77,18598060133333;True
+2022-01-01;2022;1;0;104,00699166;Antioquia;ingresos_totales_reales;81,34880989950001;True
+2022-02-01;2022;2;0;95,392287605;Antioquia;ingresos_totales_reales;84,93770307291668;True
+2022-03-01;2022;3;0;109,27471855;Antioquia;ingresos_totales_reales;88,66875405566667;True
+2022-04-01;2022;4;0;112,3035715;Antioquia;ingresos_totales_reales;94,31209996733334;True
+2022-05-01;2022;5;0;107,04038944;Antioquia;ingresos_totales_reales;99,209912062;True
+2022-06-01;2022;6;0;109,90156014;Antioquia;ingresos_totales_reales;103,12948114858334;False
+2022-07-01;2022;7;0;131,52458204;Antioquia;ingresos_totales_reales;106,76756382275;False
+2022-08-01;2022;8;0;134,63675346;Antioquia;ingresos_totales_reales;110,36203874291668;False
+2022-09-01;2022;9;0;120,43254036;Antioquia;ingresos_totales_reales;112,76874428791666;False
+2022-10-01;2022;10;0;127,32106705;Antioquia;ingresos_totales_reales;114,99296852875;False
+2022-11-01;2022;11;0;136,65824071;Antioquia;ingresos_totales_reales;117,32986871125;False
+2022-12-01;2022;12;0;137,02056707;Antioquia;ingresos_totales_reales;118,79277246541666;False
+2023-01-01;2023;1;0;120,56135369;Antioquia;ingresos_totales_reales;120,17230263458336;False
+2023-02-01;2023;2;0;109,6236962;Antioquia;ingresos_totales_reales;121,35825335083332;False
+2023-03-01;2023;3;0;117,01920264;Antioquia;ingresos_totales_reales;122,003627025;False
+2023-04-01;2023;4;0;108,83947007;Antioquia;ingresos_totales_reales;121,71495190583332;False
+2023-05-01;2023;5;0;117,49744484;Antioquia;ingresos_totales_reales;122,58637318916668;False
+2023-06-01;2023;6;0;109,29861016;Antioquia;ingresos_totales_reales;122,5361273575;False
+2023-07-01;2023;7;0;130,7197125;Antioquia;ingresos_totales_reales;122,46905489583334;False
+2023-08-01;2023;8;0;129,16826927;Antioquia;ingresos_totales_reales;122,01334788;False
+2023-09-01;2023;9;0;109,60732973;Antioquia;ingresos_totales_reales;121,11124699416668;False
+2023-10-01;2023;10;0;107,58992761;Antioquia;ingresos_totales_reales;119,46698537416668;False
+2023-11-01;2023;11;0;130,90744655;Antioquia;ingresos_totales_reales;118,9877525275;False
+2023-12-01;2023;12;0;115,87926151;Antioquia;ingresos_totales_reales;117,22597706416668;False
+2024-01-01;2024;1;0;105,46280677;Antioquia;ingresos_totales_reales;115,96776482083334;False
+2024-02-01;2024;2;0;100,50209429;Antioquia;ingresos_totales_reales;115,20763132833332;False
+2024-03-01;2024;3;0;103,45800676;Antioquia;ingresos_totales_reales;114,07753167166668;False
+2024-04-01;2024;4;0;98,15106781;Antioquia;ingresos_totales_reales;113,18683148333334;False
+2024-05-01;2024;5;0;100,99204579;Antioquia;ingresos_totales_reales;111,8113815625;False
+2024-06-01;2024;6;0;99,921308858;Antioquia;ingresos_totales_reales;111,02993978733332;False
+2024-07-01;2024;7;0;112,24008363;Antioquia;ingresos_totales_reales;109,48997071483336;False
+2024-08-01;2024;8;0;123,4921727;Antioquia;ingresos_totales_reales;109,01696266733336;False
+2024-09-01;2024;9;0;102,18216319;Antioquia;ingresos_totales_reales;108,398198789;False
+2024-10-01;2024;10;0;105,80274551;Antioquia;ingresos_totales_reales;108,24926694733334;False
+2024-11-01;2024;11;0;114,1064108;Antioquia;ingresos_totales_reales;106,84918063483332;False
+2024-12-01;2024;12;0;121,54748783;Antioquia;ingresos_totales_reales;107,32153282816664;False
+2025-01-01;2025;1;0;102,52782891;Antioquia;ingresos_totales_reales;107,07695133983334;False
+2025-02-01;2025;2;0;95,508685864;Antioquia;ingresos_totales_reales;106,660833971;False
+2025-03-01;2025;3;0;103,01765021;Antioquia;ingresos_totales_reales;106,62413759183336;False
+2025-04-01;2025;4;0;99,391998634;Antioquia;ingresos_totales_reales;106,72754849383334;False
+2025-05-01;2025;5;0;100,20173776;Antioquia;ingresos_totales_reales;106,66168949133332;False
+2025-06-01;2025;6;0;94,585935174;Antioquia;ingresos_totales_reales;106,21707501766666;False
+2025-07-01;2025;7;0;115,21047906;Antioquia;ingresos_totales_reales;106,46460797016664;False
+2025-08-01;2025;8;0;117,58926769;Antioquia;ingresos_totales_reales;105,97269921933334;False
+2025-09-01;2025;9;0;99,568360339;Antioquia;ingresos_totales_reales;105,75488231508336;False
+2025-10-01;2025;10;0;105,2996441;Antioquia;ingresos_totales_reales;105,71295719758332;False
+2025-11-01;2025;11;0;110,11128412;Antioquia;ingresos_totales_reales;105,38002997425;False
+2025-12-01;2025;12;0;104,3875466;Antioquia;ingresos_totales_reales;103,95003487175;False
+2026-01-01;2026;1;0;103,41132963;Antioquia;ingresos_totales_reales;104,02365993175;False
+2026-02-01;2026;2;0;87,53992075;Antioquia;ingresos_totales_reales;103,35959617225;False
+2026-03-01;2026;3;0;93,691927992;Antioquia;ingresos_totales_reales;102,58245265408333;False
+2026-04-01;2026;4;0;84,86283874;Antioquia;ingresos_totales_reales;101,37168932958332;False
+2026-05-01;2026;5;0;89,768625528;Antioquia;ingresos_totales_reales;100,50226331025;False
+2026-06-01;2026;6;0;78,28461253;Antioquia;ingresos_totales_reales;99,14381975658333;True
+2026-07-01;2026;7;0;98,372613238;Antioquia;ingresos_totales_reales;97,74066427141666;True
+2026-08-01;2026;8;0;101,99716832;Antioquia;ingresos_totales_reales;96,44132265725;True
+2019-01-01;2019;1;0;68,965998749;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;91,903519091;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;98,746506324;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;88,82429118;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;109,51439477;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;93,975445873;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;100,95024758;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;106,04589219;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;113,12772789;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;113,05539288;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;117,04209588;Bogotá, D. C.;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;97,848487591;Bogotá, D. C.;ingresos_totales_reales;99,99999999983334;True
+2020-01-01;2020;1;0;71,825448868;Bogotá, D. C.;ingresos_totales_reales;100,23828750975;False
+2020-02-01;2020;2;0;98,261512553;Bogotá, D. C.;ingresos_totales_reales;100,76812029825;False
+2020-03-01;2020;3;1;56,353113382;Bogotá, D. C.;ingresos_totales_reales;97,23533755308334;True
+2020-04-01;2020;4;1;10,382356547;Bogotá, D. C.;ingresos_totales_reales;90,698509667;True
+2020-05-01;2020;5;1;9,7797900239;Bogotá, D. C.;ingresos_totales_reales;82,38729260482499;True
+2020-06-01;2020;6;1;12,497898901;Bogotá, D. C.;ingresos_totales_reales;75,597497023825;True
+2020-07-01;2020;7;1;11,454771663;Bogotá, D. C.;ingresos_totales_reales;68,13954069740832;True
+2020-08-01;2020;8;1;12,524367393;Bogotá, D. C.;ingresos_totales_reales;60,346080297658325;True
+2020-09-01;2020;9;1;16,631508961;Bogotá, D. C.;ingresos_totales_reales;52,30472872024166;True
+2020-10-01;2020;10;1;24,808584797;Bogotá, D. C.;ingresos_totales_reales;44,95082804665833;True
+2020-11-01;2020;11;1;35,95603801;Bogotá, D. C.;ingresos_totales_reales;38,19365655749167;True
+2020-12-01;2020;12;1;37,801414402;Bogotá, D. C.;ingresos_totales_reales;33,189733791741666;True
+2021-01-01;2021;1;1;23,615760854;Bogotá, D. C.;ingresos_totales_reales;29,172259790575;True
+2021-02-01;2021;2;1;28,971334374;Bogotá, D. C.;ingresos_totales_reales;23,39807827565833;True
+2021-03-01;2021;3;1;36,732704598;Bogotá, D. C.;ingresos_totales_reales;21,763044210325003;True
+2021-04-01;2021;4;1;29,640914376;Bogotá, D. C.;ingresos_totales_reales;23,36792402940833;True
+2021-05-01;2021;5;1;32,128182905;Bogotá, D. C.;ingresos_totales_reales;25,230290102833333;True
+2021-06-01;2021;6;1;38,296900596;Bogotá, D. C.;ingresos_totales_reales;27,38020691075;True
+2021-07-01;2021;7;1;44,608339613;Bogotá, D. C.;ingresos_totales_reales;30,143004239916667;True
+2021-08-01;2021;8;1;52,067033613;Bogotá, D. C.;ingresos_totales_reales;33,438226424916664;True
+2021-09-01;2021;9;1;59,483234955;Bogotá, D. C.;ingresos_totales_reales;37,009203591083335;True
+2021-10-01;2021;10;1;69,365655439;Bogotá, D. C.;ingresos_totales_reales;40,72229281125;True
+2021-11-01;2021;11;1;81,844291935;Bogotá, D. C.;ingresos_totales_reales;44,54631397166667;True
+2021-12-01;2021;12;1;73,800602088;Bogotá, D. C.;ingresos_totales_reales;47,54624627883334;True
+2022-01-01;2022;1;0;46,526668795;Bogotá, D. C.;ingresos_totales_reales;49,45548860725;True
+2022-02-01;2022;2;0;63,870841617;Bogotá, D. C.;ingresos_totales_reales;52,3637808775;True
+2022-03-01;2022;3;0;87,962010916;Bogotá, D. C.;ingresos_totales_reales;56,632889737333336;True
+2022-04-01;2022;4;0;74,703663721;Bogotá, D. C.;ingresos_totales_reales;60,38811884941666;True
+2022-05-01;2022;5;0;87,375260664;Bogotá, D. C.;ingresos_totales_reales;64,992041996;True
+2022-06-01;2022;6;0;82,480579868;Bogotá, D. C.;ingresos_totales_reales;68,67401526866668;True
+2022-07-01;2022;7;0;86,77026354;Bogotá, D. C.;ingresos_totales_reales;72,18750892925;True
+2022-08-01;2022;8;0;89,444566625;Bogotá, D. C.;ingresos_totales_reales;75,30230334691667;True
+2022-09-01;2022;9;0;101,37664249;Bogotá, D. C.;ingresos_totales_reales;78,79342064149999;True
+2022-10-01;2022;10;0;110,0992107;Bogotá, D. C.;ingresos_totales_reales;82,18788357991666;True
+2022-11-01;2022;11;0;109,97957723;Bogotá, D. C.;ingresos_totales_reales;84,53249068783333;True
+2022-12-01;2022;12;0;86,237516415;Bogotá, D. C.;ingresos_totales_reales;85,56890021508333;True
+2023-01-01;2023;1;0;67,296116773;Bogotá, D. C.;ingresos_totales_reales;87,29968754658334;True
+2023-02-01;2023;2;0;89,05508588;Bogotá, D. C.;ingresos_totales_reales;89,3983745685;True
+2023-03-01;2023;3;0;106,19968354;Bogotá, D. C.;ingresos_totales_reales;90,9181806205;True
+2023-04-01;2023;4;0;80,288192361;Bogotá, D. C.;ingresos_totales_reales;91,38355800716666;True
+2023-05-01;2023;5;0;90,391071301;Bogotá, D. C.;ingresos_totales_reales;91,63487556025;True
+2023-06-01;2023;6;0;91,914304562;Bogotá, D. C.;ingresos_totales_reales;92,42101928475;True
+2023-07-01;2023;7;0;85,121013306;Bogotá, D. C.;ingresos_totales_reales;92,28358176525;True
+2023-08-01;2023;8;0;92,879146013;Bogotá, D. C.;ingresos_totales_reales;92,56979671425;True
+2023-09-01;2023;9;0;94,274450651;Bogotá, D. C.;ingresos_totales_reales;91,97794739433331;True
+2023-10-01;2023;10;0;95,216593;Bogotá, D. C.;ingresos_totales_reales;90,73772925266668;True
+2023-11-01;2023;11;0;105,73516987;Bogotá, D. C.;ingresos_totales_reales;90,38402863933334;True
+2023-12-01;2023;12;0;90,377187333;Bogotá, D. C.;ingresos_totales_reales;90,72900121583332;True
+2024-01-01;2024;1;0;63,798453289;Bogotá, D. C.;ingresos_totales_reales;90,43752925883332;True
+2024-02-01;2024;2;0;86,528944267;Bogotá, D. C.;ingresos_totales_reales;90,22701745775;True
+2024-03-01;2024;3;0;84,84079031;Bogotá, D. C.;ingresos_totales_reales;88,44710968858332;True
+2024-04-01;2024;4;0;89,497727332;Bogotá, D. C.;ingresos_totales_reales;89,21457093616668;True
+2024-05-01;2024;5;0;85,840630981;Bogotá, D. C.;ingresos_totales_reales;88,83536757616666;True
+2024-06-01;2024;6;0;86,801117223;Bogotá, D. C.;ingresos_totales_reales;88,40926863124999;True
+2024-07-01;2024;7;0;86,697050809;Bogotá, D. C.;ingresos_totales_reales;88,54060508983333;True
+2024-08-01;2024;8;0;91,316846964;Bogotá, D. C.;ingresos_totales_reales;88,41041350241666;True
+2024-09-01;2024;9;0;97,316827322;Bogotá, D. C.;ingresos_totales_reales;88,66394489166667;True
+2024-10-01;2024;10;0;94,80968455;Bogotá, D. C.;ingresos_totales_reales;88,63003585416668;True
+2024-11-01;2024;11;0;107,56302587;Bogotá, D. C.;ingresos_totales_reales;88,7823571875;True
+2024-12-01;2024;12;0;84,506522873;Bogotá, D. C.;ingresos_totales_reales;88,29313514916667;True
+2025-01-01;2025;1;0;64,042414515;Bogotá, D. C.;ingresos_totales_reales;88,31346525133334;True
+2025-02-01;2025;2;0;82,831947887;Bogotá, D. C.;ingresos_totales_reales;88,00538221966667;True
+2025-03-01;2025;3;0;89,00604779;Bogotá, D. C.;ingresos_totales_reales;88,35248700966666;True
+2025-04-01;2025;4;0;74,94146545;Bogotá, D. C.;ingresos_totales_reales;87,13946518616666;True
+2025-05-01;2025;5;0;86,67673286;Bogotá, D. C.;ingresos_totales_reales;87,20914034275;True
+2025-06-01;2025;6;0;81,621506456;Bogotá, D. C.;ingresos_totales_reales;86,77750611216668;True
+2025-07-01;2025;7;0;85,677534813;Bogotá, D. C.;ingresos_totales_reales;86,69254644583333;True
+2025-08-01;2025;8;0;85,033393281;Bogotá, D. C.;ingresos_totales_reales;86,16892530558333;True
+2025-09-01;2025;9;0;89,730496183;Bogotá, D. C.;ingresos_totales_reales;85,536731044;True
+2025-10-01;2025;10;0;96,789562989;Bogotá, D. C.;ingresos_totales_reales;85,70172091391667;True
+2025-11-01;2025;11;0;102,53053677;Bogotá, D. C.;ingresos_totales_reales;85,28234682225;True
+2025-12-01;2025;12;0;80,767856664;Bogotá, D. C.;ingresos_totales_reales;84,97079130483333;True
+2026-01-01;2026;1;0;58,082564203;Bogotá, D. C.;ingresos_totales_reales;84,47413711216667;True
+2026-02-01;2026;2;0;76,937751022;Bogotá, D. C.;ingresos_totales_reales;83,98295404008333;True
+2026-03-01;2026;3;0;83,919656901;Bogotá, D. C.;ingresos_totales_reales;83,55908813266667;True
+2026-04-01;2026;4;0;74,392531035;Bogotá, D. C.;ingresos_totales_reales;83,51334359808332;True
+2026-05-01;2026;5;0;80,0290995;Bogotá, D. C.;ingresos_totales_reales;82,95937415141667;True
+2026-06-01;2026;6;0;69,290666394;Bogotá, D. C.;ingresos_totales_reales;81,93180414625;True
+2026-07-01;2026;7;0;75,908746261;Bogotá, D. C.;ingresos_totales_reales;81,11773843358334;True
+2026-08-01;2026;8;0;76,426047625;Bogotá, D. C.;ingresos_totales_reales;80,40045962891666;True
+2019-01-01;2019;1;0;110,11797307;Caribe;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;80,100603731;Caribe;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;103,71442855;Caribe;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;92,051301883;Caribe;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;81,39646891;Caribe;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;96,31938624;Caribe;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;101,55772076;Caribe;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;110,75555848;Caribe;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;98,062971789;Caribe;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;94,299183053;Caribe;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;107,14183426;Caribe;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;124,48256928;Caribe;ingresos_totales_reales;100,0000000005;False
+2020-01-01;2020;1;0;123,26162331;Caribe;ingresos_totales_reales;101,09530418716666;False
+2020-02-01;2020;2;0;103,56427527;Caribe;ingresos_totales_reales;103,05061014875;False
+2020-03-01;2020;3;1;50,384534687;Caribe;ingresos_totales_reales;98,60645232683332;True
+2020-04-01;2020;4;1;3,2628646064;Caribe;ingresos_totales_reales;91,20741588711668;True
+2020-05-01;2020;5;1;3,5629010181;Caribe;ingresos_totales_reales;84,72128522945833;True
+2020-06-01;2020;6;1;5,7423347587;Caribe;ingresos_totales_reales;77,17319760601667;True
+2020-07-01;2020;7;1;7,8660229525;Caribe;ingresos_totales_reales;69,36555612205834;True
+2020-08-01;2020;8;1;8,0128814024;Caribe;ingresos_totales_reales;60,80366636559166;True
+2020-09-01;2020;9;1;19,135336739;Caribe;ingresos_totales_reales;54,226363444758334;True
+2020-10-01;2020;10;1;49,781470299;Caribe;ingresos_totales_reales;50,51655404859167;True
+2020-11-01;2020;11;1;59,810053358;Caribe;ingresos_totales_reales;46,572238973424994;True
+2020-12-01;2020;12;1;82,588911411;Caribe;ingresos_totales_reales;43,081100817675;True
+2021-01-01;2021;1;1;98,624801261;Caribe;ingresos_totales_reales;41,02803231359167;True
+2021-02-01;2021;2;1;66,659525585;Caribe;ingresos_totales_reales;37,952636506508334;True
+2021-03-01;2021;3;1;80,088619916;Caribe;ingresos_totales_reales;40,42797694225833;True
+2021-04-01;2021;4;1;50,248474423;Caribe;ingresos_totales_reales;44,343444426975;True
+2021-05-01;2021;5;1;56,619381649;Caribe;ingresos_totales_reales;48,76481781288334;True
+2021-06-01;2021;6;1;93,003537049;Caribe;ingresos_totales_reales;56,03658467040833;True
+2021-07-01;2021;7;1;111,8367795;Caribe;ingresos_totales_reales;64,7008143827;True
+2021-08-01;2021;8;1;110,19884736;Caribe;ingresos_totales_reales;73,21631154583334;True
+2021-09-01;2021;9;1;103,96518001;Caribe;ingresos_totales_reales;80,28546515175;True
+2021-10-01;2021;10;1;134,5724494;Caribe;ingresos_totales_reales;87,35138007683334;True
+2021-11-01;2021;11;1;127,17926985;Caribe;ingresos_totales_reales;92,96548145116668;True
+2021-12-01;2021;12;1;148,79973883;Caribe;ingresos_totales_reales;98,48305040275;True
+2022-01-01;2022;1;0;145,45105144;Caribe;ingresos_totales_reales;102,38523791766666;False
+2022-02-01;2022;2;0;101,31087726;Caribe;ingresos_totales_reales;105,27285055725;False
+2022-03-01;2022;3;0;125,72819281;Caribe;ingresos_totales_reales;109,07614829841668;False
+2022-04-01;2022;4;0;131,43004273;Caribe;ingresos_totales_reales;115,84127899066668;False
+2022-05-01;2022;5;0;107,54845377;Caribe;ingresos_totales_reales;120,08536833408334;False
+2022-06-01;2022;6;0;121,84795844;Caribe;ingresos_totales_reales;122,48907011666668;False
+2022-07-01;2022;7;0;143,10887404;Caribe;ingresos_totales_reales;125,095077995;False
+2022-08-01;2022;8;0;129,88202621;Caribe;ingresos_totales_reales;126,73534289916664;False
+2022-09-01;2022;9;0;115,06800293;Caribe;ingresos_totales_reales;127,6605781425;False
+2022-10-01;2022;10;0;123,37922124;Caribe;ingresos_totales_reales;126,72780912916664;False
+2022-11-01;2022;11;0;125,63530041;Caribe;ingresos_totales_reales;126,59914500916666;False
+2022-12-01;2022;12;0;148,71585196;Caribe;ingresos_totales_reales;126,59215443666666;False
+2023-01-01;2023;1;0;141,89566426;Caribe;ingresos_totales_reales;126,29587217166666;False
+2023-02-01;2023;2;0;123,85398107;Caribe;ingresos_totales_reales;128,17446415583333;False
+2023-03-01;2023;3;0;115,11627416;Caribe;ingresos_totales_reales;127,29013760166669;False
+2023-04-01;2023;4;0;109,51022795;Caribe;ingresos_totales_reales;125,46348637;False
+2023-05-01;2023;5;0;98,266520094;Caribe;ingresos_totales_reales;124,68999189699998;False
+2023-06-01;2023;6;0;105,80971995;Caribe;ingresos_totales_reales;123,35347202283332;False
+2023-07-01;2023;7;0;122,13293741;Caribe;ingresos_totales_reales;121,60547730366666;False
+2023-08-01;2023;8;0;118,43240028;Caribe;ingresos_totales_reales;120,6513418095;False
+2023-09-01;2023;9;0;109,57558107;Caribe;ingresos_totales_reales;120,19363998783332;False
+2023-10-01;2023;10;0;108,44310447;Caribe;ingresos_totales_reales;118,94896359033334;False
+2023-11-01;2023;11;0;121,99690418;Caribe;ingresos_totales_reales;118,6457639045;False
+2023-12-01;2023;12;0;129,852684;Caribe;ingresos_totales_reales;117,07383324116664;False
+2024-01-01;2024;1;0;120,54493491;Caribe;ingresos_totales_reales;115,29460579533334;False
+2024-02-01;2024;2;0;113,60679118;Caribe;ingresos_totales_reales;114,44067330449998;False
+2024-03-01;2024;3;0;113,13138773;Caribe;ingresos_totales_reales;114,275266102;False
+2024-04-01;2024;4;0;94,246813768;Caribe;ingresos_totales_reales;113,00331492016666;False
+2024-05-01;2024;5;0;104,89262277;Caribe;ingresos_totales_reales;113,55549014316668;False
+2024-06-01;2024;6;0;109,51314959;Caribe;ingresos_totales_reales;113,86410927983331;False
+2024-07-01;2024;7;0;111,80852689;Caribe;ingresos_totales_reales;113,0037417365;False
+2024-08-01;2024;8;0;114,46635512;Caribe;ingresos_totales_reales;112,67323797316668;False
+2024-09-01;2024;9;0;112,13713425;Caribe;ingresos_totales_reales;112,88670073816668;False
+2024-10-01;2024;10;0;112,16616515;Caribe;ingresos_totales_reales;113,19695579483334;False
+2024-11-01;2024;11;0;113,01057346;Caribe;ingresos_totales_reales;112,4480949015;False
+2024-12-01;2024;12;0;124,94403791;Caribe;ingresos_totales_reales;112,03904106066666;False
+2025-01-01;2025;1;0;122,83540674;Caribe;ingresos_totales_reales;112,22991371316664;False
+2025-02-01;2025;2;0;107,13015841;Caribe;ingresos_totales_reales;111,69019431566667;False
+2025-03-01;2025;3;0;115,88040739;Caribe;ingresos_totales_reales;111,91927928733332;False
+2025-04-01;2025;4;0;94,699889118;Caribe;ingresos_totales_reales;111,9570355665;False
+2025-05-01;2025;5;0;100,08778836;Caribe;ingresos_totales_reales;111,556632699;False
+2025-06-01;2025;6;0;107,81607194;Caribe;ingresos_totales_reales;111,4152095615;False
+2025-07-01;2025;7;0;115,73716956;Caribe;ingresos_totales_reales;111,74259645066668;False
+2025-08-01;2025;8;0;114,28770549;Caribe;ingresos_totales_reales;111,7277089815;False
+2025-09-01;2025;9;0;102,96583944;Caribe;ingresos_totales_reales;110,963434414;False
+2025-10-01;2025;10;0;108,86475325;Caribe;ingresos_totales_reales;110,68831675566666;False
+2025-11-01;2025;11;0;117,12346586;Caribe;ingresos_totales_reales;111,031057789;False
+2025-12-01;2025;12;0;128,29303854;Caribe;ingresos_totales_reales;111,31014117483336;False
+2026-01-01;2026;1;0;123,59956245;Caribe;ingresos_totales_reales;111,37382081733334;False
+2026-02-01;2026;2;0;100,97036635;Caribe;ingresos_totales_reales;110,86050481233332;False
+2026-03-01;2026;3;0;102,88572845;Caribe;ingresos_totales_reales;109,77761490066666;False
+2026-04-01;2026;4;0;94,562284736;Caribe;ingresos_totales_reales;109,76614786883331;False
+2026-05-01;2026;5;0;93,467913574;Caribe;ingresos_totales_reales;109,21449163666666;False
+2026-06-01;2026;6;0;98,802153324;Caribe;ingresos_totales_reales;108,463331752;False
+2026-07-01;2026;7;0;111,1656235;Caribe;ingresos_totales_reales;108,08236958033336;False
+2026-08-01;2026;8;0;101,70750038;Caribe;ingresos_totales_reales;107,0340191545;False
+2019-01-01;2019;1;0;119,84045495;Cartagena;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;99,852184703;Cartagena;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;107,27562797;Cartagena;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;92,548162108;Cartagena;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;86,552445463;Cartagena;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;82,023459887;Cartagena;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;94,915938778;Cartagena;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;104,6529176;Cartagena;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;90,129630205;Cartagena;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;90,902056983;Cartagena;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;105,62344627;Cartagena;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;125,68367509;Cartagena;ingresos_totales_reales;100,00000000058331;False
+2020-01-01;2020;1;0;132,34626948;Cartagena;ingresos_totales_reales;101,04215121141664;False
+2020-02-01;2020;2;0;109,46048558;Cartagena;ingresos_totales_reales;101,84284295116667;False
+2020-03-01;2020;3;1;53,770517849;Cartagena;ingresos_totales_reales;97,38408377441664;True
+2020-04-01;2020;4;1;0,9797126161;Cartagena;ingresos_totales_reales;89,75337965009167;True
+2020-05-01;2020;5;1;1,2573605141;Cartagena;ingresos_totales_reales;82,64545590434999;True
+2020-06-01;2020;6;1;1,4579845644;Cartagena;ingresos_totales_reales;75,93166629413334;True
+2020-07-01;2020;7;1;1,5077776634;Cartagena;ingresos_totales_reales;68,14765286791666;True
+2020-08-01;2020;8;1;1,4118237796;Cartagena;ingresos_totales_reales;59,54422838288334;True
+2020-09-01;2020;9;1;6,2864882585;Cartagena;ingresos_totales_reales;52,557299887341664;True
+2020-10-01;2020;10;1;30,228916675;Cartagena;ingresos_totales_reales;47,501204861675006;True
+2020-11-01;2020;11;1;36,420103765;Cartagena;ingresos_totales_reales;41,734259652925;True
+2020-12-01;2020;12;1;53,108639684;Cartagena;ingresos_totales_reales;35,686340035758334;True
+2021-01-01;2021;1;1;65,278496277;Cartagena;ingresos_totales_reales;30,097358935508336;True
+2021-02-01;2021;2;1;42,753558892;Cartagena;ingresos_totales_reales;24,538448378175;True
+2021-03-01;2021;3;1;63,64396374;Cartagena;ingresos_totales_reales;25,361235535758336;True
+2021-04-01;2021;4;1;55,361458434;Cartagena;ingresos_totales_reales;29,89304768725;True
+2021-05-01;2021;5;1;44,67857596;Cartagena;ingresos_totales_reales;33,511482307741666;True
+2021-06-01;2021;6;1;66,296397581;Cartagena;ingresos_totales_reales;38,914683392458336;True
+2021-07-01;2021;7;1;86,616656072;Cartagena;ingresos_totales_reales;46,007089926508336;True
+2021-08-01;2021;8;1;89,431189696;Cartagena;ingresos_totales_reales;53,342037086208336;True
+2021-09-01;2021;9;1;84,654449379;Cartagena;ingresos_totales_reales;59,87270051291667;True
+2021-10-01;2021;10;1;101,10181021;Cartagena;ingresos_totales_reales;65,77877497416667;True
+2021-11-01;2021;11;1;110,13956081;Cartagena;ingresos_totales_reales;71,92206306125;True
+2021-12-01;2021;12;1;139,88743141;Cartagena;ingresos_totales_reales;79,15362903841667;True
+2022-01-01;2022;1;0;136,96640936;Cartagena;ingresos_totales_reales;85,12762179533334;True
+2022-02-01;2022;2;0;105,6168673;Cartagena;ingresos_totales_reales;90,36623082933332;True
+2022-03-01;2022;3;0;122,77223389;Cartagena;ingresos_totales_reales;95,29358667516668;True
+2022-04-01;2022;4;0;124,90203809;Cartagena;ingresos_totales_reales;101,08863497983332;False
+2022-05-01;2022;5;0;108,95437768;Cartagena;ingresos_totales_reales;106,44495178983334;False
+2022-06-01;2022;6;0;115,34434075;Cartagena;ingresos_totales_reales;110,53228038725;False
+2022-07-01;2022;7;0;137,21270143;Cartagena;ingresos_totales_reales;114,74861750041669;False
+2022-08-01;2022;8;0;136,405117;Cartagena;ingresos_totales_reales;118,66311144241666;False
+2022-09-01;2022;9;0;125,91492086;Cartagena;ingresos_totales_reales;122,10148406583336;False
+2022-10-01;2022;10;0;117,18018145;Cartagena;ingresos_totales_reales;123,44134833583333;False
+2022-11-01;2022;11;0;118,95217092;Cartagena;ingresos_totales_reales;124,17573251166668;False
+2022-12-01;2022;12;0;151,14611374;Cartagena;ingresos_totales_reales;125,11395603916668;False
+2023-01-01;2023;1;0;157,56996727;Cartagena;ingresos_totales_reales;126,83091919833332;False
+2023-02-01;2023;2;0;128,91947978;Cartagena;ingresos_totales_reales;128,77280357166669;False
+2023-03-01;2023;3;0;133,65904334;Cartagena;ingresos_totales_reales;129,6800376925;False
+2023-04-01;2023;4;0;118,1403639;Cartagena;ingresos_totales_reales;129,11656484333335;False
+2023-05-01;2023;5;0;109,67432227;Cartagena;ingresos_totales_reales;129,17656022583333;False
+2023-06-01;2023;6;0;116,36503765;Cartagena;ingresos_totales_reales;129,26161830083333;False
+2023-07-01;2023;7;0;130,68405656;Cartagena;ingresos_totales_reales;128,71756456166668;False
+2023-08-01;2023;8;0;130,2263532;Cartagena;ingresos_totales_reales;128,20266757833335;False
+2023-09-01;2023;9;0;108,38199495;Cartagena;ingresos_totales_reales;126,74159041916666;False
+2023-10-01;2023;10;0;100,51799102;Cartagena;ingresos_totales_reales;125,35307455;False
+2023-11-01;2023;11;0;117,2669993;Cartagena;ingresos_totales_reales;125,21264358166664;False
+2023-12-01;2023;12;0;137,49806627;Cartagena;ingresos_totales_reales;124,0753062925;False
+2024-01-01;2024;1;0;137,59124472;Cartagena;ingresos_totales_reales;122,41041274666668;False
+2024-02-01;2024;2;0;122,27746459;Cartagena;ingresos_totales_reales;121,85691148083336;False
+2024-03-01;2024;3;0;129,27422842;Cartagena;ingresos_totales_reales;121,4915102375;False
+2024-04-01;2024;4;0;108,6118141;Cartagena;ingresos_totales_reales;120,69746442083331;False
+2024-05-01;2024;5;0;103,61653274;Cartagena;ingresos_totales_reales;120,19264862666668;False
+2024-06-01;2024;6;0;109,76044286;Cartagena;ingresos_totales_reales;119,6422657275;False
+2024-07-01;2024;7;0;115,72996518;Cartagena;ingresos_totales_reales;118,39609144583332;False
+2024-08-01;2024;8;0;126,44310964;Cartagena;ingresos_totales_reales;118,08082114916668;False
+2024-09-01;2024;9;0;106,43417835;Cartagena;ingresos_totales_reales;117,91850309916668;False
+2024-10-01;2024;10;0;106,47474583;Cartagena;ingresos_totales_reales;118,41489933333334;False
+2024-11-01;2024;11;0;119,35883293;Cartagena;ingresos_totales_reales;118,5892188025;False
+2024-12-01;2024;12;0;135,98738994;Cartagena;ingresos_totales_reales;118,46332910833333;False
+2025-01-01;2025;1;0;142,1807798;Cartagena;ingresos_totales_reales;118,845790365;False
+2025-02-01;2025;2;0;118,01150015;Cartagena;ingresos_totales_reales;118,49029332833334;False
+2025-03-01;2025;3;0;124,18365647;Cartagena;ingresos_totales_reales;118,06607899916668;False
+2025-04-01;2025;4;0;107,57261723;Cartagena;ingresos_totales_reales;117,97947926;False
+2025-05-01;2025;5;0;96,887199484;Cartagena;ingresos_totales_reales;117,41870148866668;False
+2025-06-01;2025;6;0;102,83564747;Cartagena;ingresos_totales_reales;116,84163520616666;False
+2025-07-01;2025;7;0;110,92288504;Cartagena;ingresos_totales_reales;116,4410451945;False
+2025-08-01;2025;8;0;115,62621875;Cartagena;ingresos_totales_reales;115,53963762033334;False
+2025-09-01;2025;9;0;99,75335699;Cartagena;ingresos_totales_reales;114,982902507;False
+2025-10-01;2025;10;0;103,12014466;Cartagena;ingresos_totales_reales;114,7033524095;False
+2025-11-01;2025;11;0;109,85467661;Cartagena;ingresos_totales_reales;113,91133938283332;False
+2025-12-01;2025;12;0;134,66399534;Cartagena;ingresos_totales_reales;113,8010564995;False
+2026-01-01;2026;1;0;132,72923783;Cartagena;ingresos_totales_reales;113,013428002;False
+2026-02-01;2026;2;0;112,89033471;Cartagena;ingresos_totales_reales;112,58666421533331;False
+2026-03-01;2026;3;0;116,41981149;Cartagena;ingresos_totales_reales;111,93967713366663;False
+2026-04-01;2026;4;0;98,141882475;Cartagena;ingresos_totales_reales;111,15378257075;False
+2026-05-01;2026;5;0;90,567173893;Cartagena;ingresos_totales_reales;110,6271137715;False
+2026-06-01;2026;6;0;84,715425108;Cartagena;ingresos_totales_reales;109,11709524133336;False
+2026-07-01;2026;7;0;101,4178626;Cartagena;ingresos_totales_reales;108,325010038;False
+2026-08-01;2026;8;0;107,23214376;Cartagena;ingresos_totales_reales;107,62550378883331;False
+2019-01-01;2019;1;0;117,53812083;Central;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;74,904857941;Central;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;82,310559221;Central;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;91,075970547;Central;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;77,339743292;Central;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;112,7651347;Central;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;105,48317728;Central;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;102,19789804;Central;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;90,497754787;Central;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;106,22435693;Central;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;112,95346369;Central;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;126,70896274;Central;ingresos_totales_reales;99,99999999983334;True
+2020-01-01;2020;1;0;122,05184402;Central;ingresos_totales_reales;100,376143599;False
+2020-02-01;2020;2;0;79,580978629;Central;ingresos_totales_reales;100,765820323;False
+2020-03-01;2020;3;1;38,934525139;Central;ingresos_totales_reales;97,15115081616666;True
+2020-04-01;2020;4;1;2,4172470922;Central;ingresos_totales_reales;89,76292386159999;True
+2020-05-01;2020;5;1;5,3579219228;Central;ingresos_totales_reales;83,7644387475;True
+2020-06-01;2020;6;1;4,1544122114;Central;ingresos_totales_reales;74,71354520678334;True
+2020-07-01;2020;7;1;6,7577335375;Central;ingresos_totales_reales;66,48642489490832;True
+2020-08-01;2020;8;1;9,6983680468;Central;ingresos_totales_reales;58,77813072880834;True
+2020-09-01;2020;9;1;22,743115822;Central;ingresos_totales_reales;53,131910815058326;True
+2020-10-01;2020;10;1;59,559328885;Central;ingresos_totales_reales;49,243158477974994;True
+2020-11-01;2020;11;1;66,073306672;Central;ingresos_totales_reales;45,336478726475;True
+2020-12-01;2020;12;1;85,672315187;Central;ingresos_totales_reales;41,916758097058334;True
+2021-01-01;2021;1;1;81,159944891;Central;ingresos_totales_reales;38,50909983630834;True
+2021-02-01;2021;2;1;58,655309615;Central;ingresos_totales_reales;36,76529408514167;True
+2021-03-01;2021;3;1;83,640026748;Central;ingresos_totales_reales;40,49075255255833;True
+2021-04-01;2021;4;1;63,483297557;Central;ingresos_totales_reales;45,579590091291664;True
+2021-05-01;2021;5;1;50,324605713;Central;ingresos_totales_reales;49,326813740475;True
+2021-06-01;2021;6;1;88,407471712;Central;ingresos_totales_reales;56,34790203219166;True
+2021-07-01;2021;7;1;106,06621761;Central;ingresos_totales_reales;64,62360903823334;True
+2021-08-01;2021;8;1;97,694761622;Central;ingresos_totales_reales;71,95664183616667;True
+2021-09-01;2021;9;1;93,334121436;Central;ingresos_totales_reales;77,83922563733334;True
+2021-10-01;2021;10;1;129,36723891;Central;ingresos_totales_reales;83,65655147275;True
+2021-11-01;2021;11;1;113,72224434;Central;ingresos_totales_reales;87,62729627841667;True
+2021-12-01;2021;12;1;138,86272877;Central;ingresos_totales_reales;92,05983074366668;True
+2022-01-01;2022;1;0;131,31318688;Central;ingresos_totales_reales;96,23926757608332;True
+2022-02-01;2022;2;0;81,379607083;Central;ingresos_totales_reales;98,13295903175;True
+2022-03-01;2022;3;0;89,329538371;Central;ingresos_totales_reales;98,60708500033331;True
+2022-04-01;2022;4;0;111,3576463;Central;ingresos_totales_reales;102,59661406225;False
+2022-05-01;2022;5;0;86,251966013;Central;ingresos_totales_reales;105,59056075391668;False
+2022-06-01;2022;6;0;111,60293209;Central;ingresos_totales_reales;107,52351578541668;False
+2022-07-01;2022;7;0;131,9947908;Central;ingresos_totales_reales;109,68423021791666;False
+2022-08-01;2022;8;0;106,01614153;Central;ingresos_totales_reales;110,37767854358334;False
+2022-09-01;2022;9;0;98,073073502;Central;ingresos_totales_reales;110,77259121575;False
+2022-10-01;2022;10;0;120,63223859;Central;ingresos_totales_reales;110,04467452241668;False
+2022-11-01;2022;11;0;108,03899856;Central;ingresos_totales_reales;109,57107070741668;False
+2022-12-01;2022;12;0;138,9657369;Central;ingresos_totales_reales;109,57965471824998;False
+2023-01-01;2023;1;0;123,7587462;Central;ingresos_totales_reales;108,95011799491668;False
+2023-02-01;2023;2;0;82,12994365;Central;ingresos_totales_reales;109,01264604216664;False
+2023-03-01;2023;3;0;88,745853191;Central;ingresos_totales_reales;108,9640056105;False
+2023-04-01;2023;4;0;102,32645879;Central;ingresos_totales_reales;108,21140665133332;False
+2023-05-01;2023;5;0;89,871167055;Central;ingresos_totales_reales;108,51300673816668;False
+2023-06-01;2023;6;0;108,9710908;Central;ingresos_totales_reales;108,29368663066668;False
+2023-07-01;2023;7;0;124,67865879;Central;ingresos_totales_reales;107,68400896316666;False
+2023-08-01;2023;8;0;108,61536725;Central;ingresos_totales_reales;107,9006111065;False
+2023-09-01;2023;9;0;96,149312042;Central;ingresos_totales_reales;107,7402976515;False
+2023-10-01;2023;10;0;114,12313975;Central;ingresos_totales_reales;107,19787274816666;False
+2023-11-01;2023;11;0;113,59124488;Central;ingresos_totales_reales;107,6605599415;False
+2023-12-01;2023;12;0;135,85391651;Central;ingresos_totales_reales;107,40124157566667;False
+2024-01-01;2024;1;0;129,80331402;Central;ingresos_totales_reales;107,90495556066666;False
+2024-02-01;2024;2;0;78,851667813;Central;ingresos_totales_reales;107,63176590758331;False
+2024-03-01;2024;3;0;106,48747571;Central;ingresos_totales_reales;109,11023445083332;False
+2024-04-01;2024;4;0;69,616382096;Central;ingresos_totales_reales;106,38439472633333;False
+2024-05-01;2024;5;0;87,654916591;Central;ingresos_totales_reales;106,19970718766666;False
+2024-06-01;2024;6;0;109,8463202;Central;ingresos_totales_reales;106,272642971;False
+2024-07-01;2024;7;0;109,47437681;Central;ingresos_totales_reales;105,00561947266668;False
+2024-08-01;2024;8;0;102,04485727;Central;ingresos_totales_reales;104,45807697433332;False
+2024-09-01;2024;9;0;85,059582445;Central;ingresos_totales_reales;103,53393284124998;False
+2024-10-01;2024;10;0;107,73763544;Central;ingresos_totales_reales;103,00180748208334;False
+2024-11-01;2024;11;0;115,94858151;Central;ingresos_totales_reales;103,19825220125;False
+2024-12-01;2024;12;0;127,52419402;Central;ingresos_totales_reales;102,50410866041666;False
+2025-01-01;2025;1;0;125,49742941;Central;ingresos_totales_reales;102,14528494291666;False
+2025-02-01;2025;2;0;75,321805788;Central;ingresos_totales_reales;101,85112977416668;False
+2025-03-01;2025;3;0;86,386454148;Central;ingresos_totales_reales;100,176044644;False
+2025-04-01;2025;4;0;93,574481689;Central;ingresos_totales_reales;102,17255294341668;False
+2025-05-01;2025;5;0;99,37341853;Central;ingresos_totales_reales;103,14909477166668;False
+2025-06-01;2025;6;0;108,51845036;Central;ingresos_totales_reales;103,03843895166666;False
+2025-07-01;2025;7;0;110,66736765;Central;ingresos_totales_reales;103,137854855;False
+2025-08-01;2025;8;0;103,81814998;Central;ingresos_totales_reales;103,2856292475;False
+2025-09-01;2025;9;0;91,063618203;Central;ingresos_totales_reales;103,78596556066668;False
+2025-10-01;2025;10;0;114,47313526;Central;ingresos_totales_reales;104,34725721233332;False
+2025-11-01;2025;11;0;111,22238859;Central;ingresos_totales_reales;103,95340780233334;False
+2025-12-01;2025;12;0;131,89888692;Central;ingresos_totales_reales;104,317965544;False
+2026-01-01;2026;1;0;128,53978978;Central;ingresos_totales_reales;104,57149557483332;False
+2026-02-01;2026;2;0;70,581045328;Central;ingresos_totales_reales;104,17643220316666;False
+2026-03-01;2026;3;0;85,596267127;Central;ingresos_totales_reales;104,11058328474998;False
+2026-04-01;2026;4;0;82,834735732;Central;ingresos_totales_reales;103,215604455;False
+2026-05-01;2026;5;0;82,492991404;Central;ingresos_totales_reales;101,8089021945;False
+2026-06-01;2026;6;0;99,04123331;Central;ingresos_totales_reales;101,019134107;False
+2026-07-01;2026;7;0;117,3423104;Central;ingresos_totales_reales;101,57537933616668;False
+2026-08-01;2026;8;0;97,264062664;Central;ingresos_totales_reales;101,02920539316666;False
+2019-01-01;2019;1;0;121,72257152;Eje Cafetero;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;79,367923225;Eje Cafetero;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;90,308975727;Eje Cafetero;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;93,402725086;Eje Cafetero;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;85,697671404;Eje Cafetero;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;104,31396508;Eje Cafetero;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;103,03980117;Eje Cafetero;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;109,82655848;Eje Cafetero;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;88,711527338;Eje Cafetero;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;102,31311391;Eje Cafetero;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;102,43784497;Eje Cafetero;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;118,85732209;Eje Cafetero;ingresos_totales_reales;100,0;False
+2020-01-01;2020;1;0;142,75261251;Eje Cafetero;ingresos_totales_reales;101,75250341583336;False
+2020-02-01;2020;2;0;84,457906896;Eje Cafetero;ingresos_totales_reales;102,17666872175;False
+2020-03-01;2020;3;1;43,480119243;Eje Cafetero;ingresos_totales_reales;98,27426401475;True
+2020-04-01;2020;4;1;2,1853720258;Eje Cafetero;ingresos_totales_reales;90,6728179264;True
+2020-05-01;2020;5;1;3,3691377409;Eje Cafetero;ingresos_totales_reales;83,81210678780833;True
+2020-06-01;2020;6;1;3,0829703691;Eje Cafetero;ingresos_totales_reales;75,3761905619;True
+2020-07-01;2020;7;1;7,7577103619;Eje Cafetero;ingresos_totales_reales;67,43601632789166;True
+2020-08-01;2020;8;1;15,266030558;Eje Cafetero;ingresos_totales_reales;59,55597233439167;True
+2020-09-01;2020;9;1;34,79095393;Eje Cafetero;ingresos_totales_reales;55,06259121705833;True
+2020-10-01;2020;10;1;69,95195471;Eje Cafetero;ingresos_totales_reales;52,36582795039166;True
+2020-11-01;2020;11;1;70,9168004;Eje Cafetero;ingresos_totales_reales;49,739074236225;True
+2020-12-01;2020;12;1;90,418160446;Eje Cafetero;ingresos_totales_reales;47,369144099225;True
+2021-01-01;2021;1;1;97,905921995;Eje Cafetero;ingresos_totales_reales;43,63191988964167;True
+2021-02-01;2021;2;1;60,843504713;Eje Cafetero;ingresos_totales_reales;41,66405304105833;True
+2021-03-01;2021;3;1;80,381094231;Eje Cafetero;ingresos_totales_reales;44,73913429005833;True
+2021-04-01;2021;4;1;70,286288595;Eje Cafetero;ingresos_totales_reales;50,41421067082501;True
+2021-05-01;2021;5;1;37,915434005;Eje Cafetero;ingresos_totales_reales;53,29306869283334;True
+2021-06-01;2021;6;1;76,302583034;Eje Cafetero;ingresos_totales_reales;59,394703081575;True
+2021-07-01;2021;7;1;102,57335963;Eje Cafetero;ingresos_totales_reales;67,29600718725;True
+2021-08-01;2021;8;1;97,182099021;Eje Cafetero;ingresos_totales_reales;74,12234622583334;True
+2021-09-01;2021;9;1;92,611759449;Eje Cafetero;ingresos_totales_reales;78,94074668575;True
+2021-10-01;2021;10;1;118,10439904;Eje Cafetero;ingresos_totales_reales;82,95345037991667;True
+2021-11-01;2021;11;1;110,24005548;Eje Cafetero;ingresos_totales_reales;86,23038830325;True
+2021-12-01;2021;12;1;140,33275304;Eje Cafetero;ingresos_totales_reales;90,38993768608334;True
+2022-01-01;2022;1;0;142,10758608;Eje Cafetero;ingresos_totales_reales;94,07340969316664;True
+2022-02-01;2022;2;0;85,968416535;Eje Cafetero;ingresos_totales_reales;96,16715234500002;True
+2022-03-01;2022;3;0;99,39192003;Eje Cafetero;ingresos_totales_reales;97,75138782825;True
+2022-04-01;2022;4;0;123,40461227;Eje Cafetero;ingresos_totales_reales;102,17791480116666;False
+2022-05-01;2022;5;0;98,62175964;Eje Cafetero;ingresos_totales_reales;107,23677527075;False
+2022-06-01;2022;6;0;112,40936756;Eje Cafetero;ingresos_totales_reales;110,24567398125002;False
+2022-07-01;2022;7;0;143,37685059;Eje Cafetero;ingresos_totales_reales;113,64596489458334;False
+2022-08-01;2022;8;0;127,58526178;Eje Cafetero;ingresos_totales_reales;116,17956179116668;False
+2022-09-01;2022;9;0;109,76786576;Eje Cafetero;ingresos_totales_reales;117,60923731708333;False
+2022-10-01;2022;10;0;123,1908339;Eje Cafetero;ingresos_totales_reales;118,03310688875;False
+2022-11-01;2022;11;0;118,74546146;Eje Cafetero;ingresos_totales_reales;118,74189072041666;False
+2022-12-01;2022;12;0;145,97392745;Eje Cafetero;ingresos_totales_reales;119,21198858791666;False
+2023-01-01;2023;1;0;138,44729288;Eje Cafetero;ingresos_totales_reales;118,90696415458336;False
+2023-02-01;2023;2;0;92,089047925;Eje Cafetero;ingresos_totales_reales;119,41701677041664;False
+2023-03-01;2023;3;0;99,626930351;Eje Cafetero;ingresos_totales_reales;119,43660096383331;False
+2023-04-01;2023;4;0;103,80643702;Eje Cafetero;ingresos_totales_reales;117,803419693;False
+2023-05-01;2023;5;0;88,472340689;Eje Cafetero;ingresos_totales_reales;116,95763478041668;False
+2023-06-01;2023;6;0;106,72509557;Eje Cafetero;ingresos_totales_reales;116,48394544791664;False
+2023-07-01;2023;7;0;132,11487084;Eje Cafetero;ingresos_totales_reales;115,54544713541668;False
+2023-08-01;2023;8;0;120,96777673;Eje Cafetero;ingresos_totales_reales;114,99399004791668;False
+2023-09-01;2023;9;0;100,22488597;Eje Cafetero;ingresos_totales_reales;114,19874173208336;False
+2023-10-01;2023;10;0;109,09769763;Eje Cafetero;ingresos_totales_reales;113,02431370958334;False
+2023-11-01;2023;11;0;146,8827524;Eje Cafetero;ingresos_totales_reales;115,36908795458334;False
+2023-12-01;2023;12;0;147,93898003;Eje Cafetero;ingresos_totales_reales;115,53284233625;False
+2024-01-01;2024;1;0;128,45871544;Eje Cafetero;ingresos_totales_reales;114,70046088291669;False
+2024-02-01;2024;2;0;96,818676846;Eje Cafetero;ingresos_totales_reales;115,09459662633331;False
+2024-03-01;2024;3;0;119,84043909;Eje Cafetero;ingresos_totales_reales;116,77905568791664;False
+2024-04-01;2024;4;0;86,722950102;Eje Cafetero;ingresos_totales_reales;115,35543177808334;False
+2024-05-01;2024;5;0;92,25762282;Eje Cafetero;ingresos_totales_reales;115,67087195566668;False
+2024-06-01;2024;6;0;107,74263396;Eje Cafetero;ingresos_totales_reales;115,7556668215;False
+2024-07-01;2024;7;0;114,03462456;Eje Cafetero;ingresos_totales_reales;114,2489796315;False
+2024-08-01;2024;8;0;112,96407597;Eje Cafetero;ingresos_totales_reales;113,58200456816668;False
+2024-09-01;2024;9;0;97,382622821;Eje Cafetero;ingresos_totales_reales;113,34514930575;False
+2024-10-01;2024;10;0;111,96974974;Eje Cafetero;ingresos_totales_reales;113,58448698158332;False
+2024-11-01;2024;11;0;127,53975109;Eje Cafetero;ingresos_totales_reales;111,97257020575;False
+2024-12-01;2024;12;0;127,74620897;Eje Cafetero;ingresos_totales_reales;110,28983928408331;False
+2025-01-01;2025;1;0;133,90985375;Eje Cafetero;ingresos_totales_reales;110,74410080991667;False
+2025-02-01;2025;2;0;85,214077704;Eje Cafetero;ingresos_totales_reales;109,77705088141668;False
+2025-03-01;2025;3;0;100,29045938;Eje Cafetero;ingresos_totales_reales;108,14788590558334;False
+2025-04-01;2025;4;0;104,01116795;Eje Cafetero;ingresos_totales_reales;109,58857072625;False
+2025-05-01;2025;5;0;90,207087812;Eje Cafetero;ingresos_totales_reales;109,41769280891668;False
+2025-06-01;2025;6;0;105,47985842;Eje Cafetero;ingresos_totales_reales;109,22912818058332;False
+2025-07-01;2025;7;0;114,43935555;Eje Cafetero;ingresos_totales_reales;109,26285576308334;False
+2025-08-01;2025;8;0;122,43870634;Eje Cafetero;ingresos_totales_reales;110,05240829391666;False
+2025-09-01;2025;9;0;100,13596694;Eje Cafetero;ingresos_totales_reales;110,28185363716666;False
+2025-10-01;2025;10;0;119,8712367;Eje Cafetero;ingresos_totales_reales;110,94031088383332;False
+2025-11-01;2025;11;0;113,24112586;Eje Cafetero;ingresos_totales_reales;109,74875878133332;False
+2025-12-01;2025;12;0;123,57153713;Eje Cafetero;ingresos_totales_reales;109,40086946133331;False
+2026-01-01;2026;1;0;130,23854642;Eje Cafetero;ingresos_totales_reales;109,09492718383336;False
+2026-02-01;2026;2;0;89,943525531;Eje Cafetero;ingresos_totales_reales;109,48904783608332;False
+2026-03-01;2026;3;0;105,23347664;Eje Cafetero;ingresos_totales_reales;109,90096594108331;False
+2026-04-01;2026;4;0;96,182391184;Eje Cafetero;ingresos_totales_reales;109,24856787724998;False
+2026-05-01;2026;5;0;89,820659682;Eje Cafetero;ingresos_totales_reales;109,21636553308332;False
+2026-06-01;2026;6;0;96,461058646;Eje Cafetero;ingresos_totales_reales;108,46479888525;False
+2026-07-01;2026;7;0;117,89521886;Eje Cafetero;ingresos_totales_reales;108,75278749441668;False
+2026-08-01;2026;8;0;67,495695192;Eje Cafetero;ingresos_totales_reales;104,17420323208334;False
+2019-01-01;2019;1;0;106,89505162;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;83,383359983;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;96,922253349;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;94,013903687;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;90,773751118;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;102,25810253;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;100,93170078;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;103,15020057;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;97,32556987;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;109,83271914;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;103,14295101;Golfo Morrosquillo y Sabana;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;111,37043634;Golfo Morrosquillo y Sabana;ingresos_totales_reales;99,99999999975;True
+2020-01-01;2020;1;0;118,96419971;Golfo Morrosquillo y Sabana;ingresos_totales_reales;101,00576234058332;False
+2020-02-01;2020;2;0;87,849261195;Golfo Morrosquillo y Sabana;ingresos_totales_reales;101,37792077491667;False
+2020-03-01;2020;3;1;51,563045754;Golfo Morrosquillo y Sabana;ingresos_totales_reales;97,59798680866663;True
+2020-04-01;2020;4;1;1,3978549642;Golfo Morrosquillo y Sabana;ingresos_totales_reales;89,87998274843333;True
+2020-05-01;2020;5;1;1,7225321523;Golfo Morrosquillo y Sabana;ingresos_totales_reales;82,459047834625;True
+2020-06-01;2020;6;1;6,5409818168;Golfo Morrosquillo y Sabana;ingresos_totales_reales;74,48262110852501;True
+2020-07-01;2020;7;1;11,61132476;Golfo Morrosquillo y Sabana;ingresos_totales_reales;67,03925644019166;True
+2020-08-01;2020;8;1;13,312045968;Golfo Morrosquillo y Sabana;ingresos_totales_reales;59,55274355669167;True
+2020-09-01;2020;9;1;28,691989723;Golfo Morrosquillo y Sabana;ingresos_totales_reales;53,83327854444167;True
+2020-10-01;2020;10;1;52,730566237;Golfo Morrosquillo y Sabana;ingresos_totales_reales;49,074765802525;True
+2020-11-01;2020;11;1;68,661351126;Golfo Morrosquillo y Sabana;ingresos_totales_reales;46,20129914552499;True
+2020-12-01;2020;12;1;85,423051578;Golfo Morrosquillo y Sabana;ingresos_totales_reales;44,039017082025;True
+2021-01-01;2021;1;1;95,612591355;Golfo Morrosquillo y Sabana;ingresos_totales_reales;42,093049719108336;True
+2021-02-01;2021;2;1;78,664446099;Golfo Morrosquillo y Sabana;ingresos_totales_reales;41,32764846110833;True
+2021-03-01;2021;3;1;89,087995176;Golfo Morrosquillo y Sabana;ingresos_totales_reales;44,45472757960834;True
+2021-04-01;2021;4;1;67,26749068;Golfo Morrosquillo y Sabana;ingresos_totales_reales;49,94386388925833;True
+2021-05-01;2021;5;1;63,639362388;Golfo Morrosquillo y Sabana;ingresos_totales_reales;55,103599742233335;True
+2021-06-01;2021;6;1;89,990501727;Golfo Morrosquillo y Sabana;ingresos_totales_reales;62,057726401416666;True
+2021-07-01;2021;7;1;113,88603677;Golfo Morrosquillo y Sabana;ingresos_totales_reales;70,58061906891668;True
+2021-08-01;2021;8;1;111,25988138;Golfo Morrosquillo y Sabana;ingresos_totales_reales;78,74293868658333;True
+2021-09-01;2021;9;1;104,63997346;Golfo Morrosquillo y Sabana;ingresos_totales_reales;85,07193733133333;True
+2021-10-01;2021;10;1;126,36406275;Golfo Morrosquillo y Sabana;ingresos_totales_reales;91,20806204075;True
+2021-11-01;2021;11;1;134,48988873;Golfo Morrosquillo y Sabana;ingresos_totales_reales;96,69377350775;True
+2021-12-01;2021;12;1;152,12220563;Golfo Morrosquillo y Sabana;ingresos_totales_reales;102,25203634541668;False
+2022-01-01;2022;1;0;144,00866215;Golfo Morrosquillo y Sabana;ingresos_totales_reales;106,285042245;False
+2022-02-01;2022;2;0;100,73042214;Golfo Morrosquillo y Sabana;ingresos_totales_reales;108,12387358175;False
+2022-03-01;2022;3;0;109,44605053;Golfo Morrosquillo y Sabana;ingresos_totales_reales;109,82037819458334;False
+2022-04-01;2022;4;0;128,94240461;Golfo Morrosquillo y Sabana;ingresos_totales_reales;114,95995435541666;False
+2022-05-01;2022;5;0;94,074626638;Golfo Morrosquillo y Sabana;ingresos_totales_reales;117,49622637625;False
+2022-06-01;2022;6;0;121,02965721;Golfo Morrosquillo y Sabana;ingresos_totales_reales;120,08282266649998;False
+2022-07-01;2022;7;0;145,28571936;Golfo Morrosquillo y Sabana;ingresos_totales_reales;122,69946288233332;False
+2022-08-01;2022;8;0;139,10615059;Golfo Morrosquillo y Sabana;ingresos_totales_reales;125,01998531649998;False
+2022-09-01;2022;9;0;122,39650704;Golfo Morrosquillo y Sabana;ingresos_totales_reales;126,49969644816667;False
+2022-10-01;2022;10;0;132,39118879;Golfo Morrosquillo y Sabana;ingresos_totales_reales;127,0019569515;False
+2022-11-01;2022;11;0;122,2961472;Golfo Morrosquillo y Sabana;ingresos_totales_reales;125,985811824;False
+2022-12-01;2022;12;0;140,24908062;Golfo Morrosquillo y Sabana;ingresos_totales_reales;124,99638473983332;False
+2023-01-01;2023;1;0;136,75258807;Golfo Morrosquillo y Sabana;ingresos_totales_reales;124,39171189983334;False
+2023-02-01;2023;2;0;92,256889056;Golfo Morrosquillo y Sabana;ingresos_totales_reales;123,68558414283332;False
+2023-03-01;2023;3;0;101,76507855;Golfo Morrosquillo y Sabana;ingresos_totales_reales;123,0455031445;False
+2023-04-01;2023;4;0;106,75441562;Golfo Morrosquillo y Sabana;ingresos_totales_reales;121,196504062;False
+2023-05-01;2023;5;0;92,267456449;Golfo Morrosquillo y Sabana;ingresos_totales_reales;121,04590654624998;False
+2023-06-01;2023;6;0;111,48363288;Golfo Morrosquillo y Sabana;ingresos_totales_reales;120,25040451875002;False
+2023-07-01;2023;7;0;110,45502683;Golfo Morrosquillo y Sabana;ingresos_totales_reales;117,34784680791668;False
+2023-08-01;2023;8;0;120,80382607;Golfo Morrosquillo y Sabana;ingresos_totales_reales;115,82265309791669;False
+2023-09-01;2023;9;0;98,910790114;Golfo Morrosquillo y Sabana;ingresos_totales_reales;113,86551002074998;False
+2023-10-01;2023;10;0;102,54567858;Golfo Morrosquillo y Sabana;ingresos_totales_reales;111,37838416991669;False
+2023-11-01;2023;11;0;106,0125475;Golfo Morrosquillo y Sabana;ingresos_totales_reales;110,02141752825;False
+2023-12-01;2023;12;0;112,73602131;Golfo Morrosquillo y Sabana;ingresos_totales_reales;107,72866258575;False
+2024-01-01;2024;1;0;125,2714868;Golfo Morrosquillo y Sabana;ingresos_totales_reales;106,77190414658332;False
+2024-02-01;2024;2;0;92,017464807;Golfo Morrosquillo y Sabana;ingresos_totales_reales;106,75195212583334;False
+2024-03-01;2024;3;0;109,28459272;Golfo Morrosquillo y Sabana;ingresos_totales_reales;107,37857830666668;False
+2024-04-01;2024;4;0;93,9517192;Golfo Morrosquillo y Sabana;ingresos_totales_reales;106,31168693833332;False
+2024-05-01;2024;5;0;90,386334899;Golfo Morrosquillo y Sabana;ingresos_totales_reales;106,15492680916668;False
+2024-06-01;2024;6;0;101,51983231;Golfo Morrosquillo y Sabana;ingresos_totales_reales;105,32461009499998;False
+2024-07-01;2024;7;0;100,88812347;Golfo Morrosquillo y Sabana;ingresos_totales_reales;104,52736814833332;False
+2024-08-01;2024;8;0;112,66885542;Golfo Morrosquillo y Sabana;ingresos_totales_reales;103,8494539275;False
+2024-09-01;2024;9;0;89,561119473;Golfo Morrosquillo y Sabana;ingresos_totales_reales;103,07031470741668;False
+2024-10-01;2024;10;0;110,79215114;Golfo Morrosquillo y Sabana;ingresos_totales_reales;103,75752075408332;False
+2024-11-01;2024;11;0;114,76809473;Golfo Morrosquillo y Sabana;ingresos_totales_reales;104,48714968991663;False
+2024-12-01;2024;12;0;128,11508344;Golfo Morrosquillo y Sabana;ingresos_totales_reales;105,76873820075;False
+2025-01-01;2025;1;0;124,30379483;Golfo Morrosquillo y Sabana;ingresos_totales_reales;105,68809720325;False
+2025-02-01;2025;2;0;93,391801999;Golfo Morrosquillo y Sabana;ingresos_totales_reales;105,80262530258334;False
+2025-03-01;2025;3;0;111,54678044;Golfo Morrosquillo y Sabana;ingresos_totales_reales;105,99114094591668;False
+2025-04-01;2025;4;0;113,19069324;Golfo Morrosquillo y Sabana;ingresos_totales_reales;107,59438878258334;False
+2025-05-01;2025;5;0;92,751413212;Golfo Morrosquillo y Sabana;ingresos_totales_reales;107,791478642;False
+2025-06-01;2025;6;0;116,17635369;Golfo Morrosquillo y Sabana;ingresos_totales_reales;109,01285542366668;False
+2025-07-01;2025;7;0;122,36457808;Golfo Morrosquillo y Sabana;ingresos_totales_reales;110,8025599745;False
+2025-08-01;2025;8;0;127,14474666;Golfo Morrosquillo y Sabana;ingresos_totales_reales;112,0088842445;False
+2025-09-01;2025;9;0;99,026070975;Golfo Morrosquillo y Sabana;ingresos_totales_reales;112,79763020299998;False
+2025-10-01;2025;10;0;122,45023157;Golfo Morrosquillo y Sabana;ingresos_totales_reales;113,7691369055;False
+2025-11-01;2025;11;0;114,87044278;Golfo Morrosquillo y Sabana;ingresos_totales_reales;113,77766590966668;False
+2025-12-01;2025;12;0;127,70433822;Golfo Morrosquillo y Sabana;ingresos_totales_reales;113,74343714133336;False
+2026-01-01;2026;1;0;149,25897927;Golfo Morrosquillo y Sabana;ingresos_totales_reales;115,82303584466666;False
+2026-02-01;2026;2;0;89,827309148;Golfo Morrosquillo y Sabana;ingresos_totales_reales;115,52599477375;False
+2026-03-01;2026;3;0;106,11517523;Golfo Morrosquillo y Sabana;ingresos_totales_reales;115,07336100624998;False
+2026-04-01;2026;4;0;105,57243775;Golfo Morrosquillo y Sabana;ingresos_totales_reales;114,43850638208332;False
+2026-05-01;2026;5;0;99,532854947;Golfo Morrosquillo y Sabana;ingresos_totales_reales;115,00362652666666;False
+2026-06-01;2026;6;0;110,23757594;Golfo Morrosquillo y Sabana;ingresos_totales_reales;114,50872838083332;False
+2026-07-01;2026;7;0;118,93924096;Golfo Morrosquillo y Sabana;ingresos_totales_reales;114,22328362083331;False
+2026-08-01;2026;8;0;124,98894637;Golfo Morrosquillo y Sabana;ingresos_totales_reales;114,04363359666668;False
+2019-01-01;2019;1;0;115,68862711;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;94,486587287;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;105,57423413;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;113,22422939;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;94,326573771;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;80,254570697;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;84,325404859;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;82,944400069;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;92,891534674;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;100,49038545;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;106,11802698;Llanos Orinoquía;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;129,67542559;Llanos Orinoquía;ingresos_totales_reales;100,00000000058331;False
+2020-01-01;2020;1;0;115,33739927;Llanos Orinoquía;ingresos_totales_reales;99,97073101391668;True
+2020-02-01;2020;2;0;90,720833723;Llanos Orinoquía;ingresos_totales_reales;99,65691821691668;True
+2020-03-01;2020;3;1;61,115232597;Llanos Orinoquía;ingresos_totales_reales;95,9520014225;True
+2020-04-01;2020;4;1;5,7083608664;Llanos Orinoquía;ingresos_totales_reales;86,9923457122;True
+2020-05-01;2020;5;1;7,2431076509;Llanos Orinoquía;ingresos_totales_reales;79,73539020219167;True
+2020-06-01;2020;6;1;14,894249858;Llanos Orinoquía;ingresos_totales_reales;74,28869679894167;True
+2020-07-01;2020;7;1;22,757665236;Llanos Orinoquía;ingresos_totales_reales;69,15805183035833;True
+2020-08-01;2020;8;1;23,317655063;Llanos Orinoquía;ingresos_totales_reales;64,18915641319167;True
+2020-09-01;2020;9;1;46,803717204;Llanos Orinoquía;ingresos_totales_reales;60,34850495735834;True
+2020-10-01;2020;10;1;86,333738955;Llanos Orinoquía;ingresos_totales_reales;59,16878441610833;True
+2020-11-01;2020;11;1;87,172342878;Llanos Orinoquía;ingresos_totales_reales;57,58997740760833;True
+2020-12-01;2020;12;1;103,16986304;Llanos Orinoquía;ingresos_totales_reales;55,38118052844166;True
+2021-01-01;2021;1;1;94,225527787;Llanos Orinoquía;ingresos_totales_reales;53,62185790485833;True
+2021-02-01;2021;2;1;73,5008745;Llanos Orinoquía;ingresos_totales_reales;52,18686130294167;True
+2021-03-01;2021;3;1;100,68009193;Llanos Orinoquía;ingresos_totales_reales;55,483932914025;True
+2021-04-01;2021;4;1;84,296678278;Llanos Orinoquía;ingresos_totales_reales;62,03295936499168;True
+2021-05-01;2021;5;1;65,251303965;Llanos Orinoquía;ingresos_totales_reales;66,8669757245;True
+2021-06-01;2021;6;1;94,244986901;Llanos Orinoquía;ingresos_totales_reales;73,47953714475001;True
+2021-07-01;2021;7;1;109,10715748;Llanos Orinoquía;ingresos_totales_reales;80,67532816508333;True
+2021-08-01;2021;8;1;109,19460692;Llanos Orinoquía;ingresos_totales_reales;87,83174081983333;True
+2021-09-01;2021;9;1;114,83112054;Llanos Orinoquía;ingresos_totales_reales;93,50069109783334;True
+2021-10-01;2021;10;1;133,81124017;Llanos Orinoquía;ingresos_totales_reales;97,45714953241668;True
+2021-11-01;2021;11;1;132,66830458;Llanos Orinoquía;ingresos_totales_reales;101,24847967425;False
+2021-12-01;2021;12;1;148,02004537;Llanos Orinoquía;ingresos_totales_reales;104,98599486841668;False
+2022-01-01;2022;1;0;131,44958224;Llanos Orinoquía;ingresos_totales_reales;108,08799940616666;False
+2022-02-01;2022;2;0;91,340536725;Llanos Orinoquía;ingresos_totales_reales;109,57463792491666;False
+2022-03-01;2022;3;0;109,37585986;Llanos Orinoquía;ingresos_totales_reales;110,29928525241668;False
+2022-04-01;2022;4;0;128,03496145;Llanos Orinoquía;ingresos_totales_reales;113,94414218341667;False
+2022-05-01;2022;5;0;98,416726935;Llanos Orinoquía;ingresos_totales_reales;116,70792743091668;False
+2022-06-01;2022;6;0;115,34323435;Llanos Orinoquía;ingresos_totales_reales;118,46611471833334;False
+2022-07-01;2022;7;0;132,11945528;Llanos Orinoquía;ingresos_totales_reales;120,38380620166669;False
+2022-08-01;2022;8;0;124,77826012;Llanos Orinoquía;ingresos_totales_reales;121,68244396833332;False
+2022-09-01;2022;9;0;122,76189837;Llanos Orinoquía;ingresos_totales_reales;122,34334212083331;False
+2022-10-01;2022;10;0;135,87498818;Llanos Orinoquía;ingresos_totales_reales;122,51532112166667;False
+2022-11-01;2022;11;0;129,72942632;Llanos Orinoquía;ingresos_totales_reales;122,2704146;False
+2022-12-01;2022;12;0;147,23414054;Llanos Orinoquía;ingresos_totales_reales;122,20492253083331;False
+2023-01-01;2023;1;0;123,61985932;Llanos Orinoquía;ingresos_totales_reales;121,55244562083334;False
+2023-02-01;2023;2;0;95,073531043;Llanos Orinoquía;ingresos_totales_reales;121,86352848066667;False
+2023-03-01;2023;3;0;104,2673851;Llanos Orinoquía;ingresos_totales_reales;121,43782225066668;False
+2023-04-01;2023;4;0;109,8526491;Llanos Orinoquía;ingresos_totales_reales;119,92262955483334;False
+2023-05-01;2023;5;0;112,73525379;Llanos Orinoquía;ingresos_totales_reales;121,11584012608331;False
+2023-06-01;2023;6;0;114,11255016;Llanos Orinoquía;ingresos_totales_reales;121,01328311025;False
+2023-07-01;2023;7;0;107,47393154;Llanos Orinoquía;ingresos_totales_reales;118,95948946525;False
+2023-08-01;2023;8;0;91,048491908;Llanos Orinoquía;ingresos_totales_reales;116,14867544758332;False
+2023-09-01;2023;9;0;98,9027123;Llanos Orinoquía;ingresos_totales_reales;114,16040994175;False
+2023-10-01;2023;10;0;116,51980513;Llanos Orinoquía;ingresos_totales_reales;112,54747802091669;False
+2023-11-01;2023;11;0;123,56666903;Llanos Orinoquía;ingresos_totales_reales;112,03391491341668;False
+2023-12-01;2023;12;0;129,0830011;Llanos Orinoquía;ingresos_totales_reales;110,52131996008336;False
+2024-01-01;2024;1;0;96,062203171;Llanos Orinoquía;ingresos_totales_reales;108,22484861433333;False
+2024-02-01;2024;2;0;86,003052781;Llanos Orinoquía;ingresos_totales_reales;107,46897542583332;False
+2024-03-01;2024;3;0;99,39092188;Llanos Orinoquía;ingresos_totales_reales;107,06260349083333;False
+2024-04-01;2024;4;0;91,764538512;Llanos Orinoquía;ingresos_totales_reales;105,55526094183334;False
+2024-05-01;2024;5;0;92,355726926;Llanos Orinoquía;ingresos_totales_reales;103,8569670365;False
+2024-06-01;2024;6;0;99,352481599;Llanos Orinoquía;ingresos_totales_reales;102,62696132308334;False
+2024-07-01;2024;7;0;96,692110913;Llanos Orinoquía;ingresos_totales_reales;101,72847627083333;False
+2024-08-01;2024;8;0;97,488819648;Llanos Orinoquía;ingresos_totales_reales;102,26517024916666;False
+2024-09-01;2024;9;0;94,831152993;Llanos Orinoquía;ingresos_totales_reales;101,92587364024996;False
+2024-10-01;2024;10;0;113,230522;Llanos Orinoquía;ingresos_totales_reales;101,65176671275;False
+2024-11-01;2024;11;0;110,77169708;Llanos Orinoquía;ingresos_totales_reales;100,58551905025;False
+2024-12-01;2024;12;0;117,96441243;Llanos Orinoquía;ingresos_totales_reales;99,65896999441668;True
+2025-01-01;2025;1;0;116,96219041;Llanos Orinoquía;ingresos_totales_reales;101,40063559766666;False
+2025-02-01;2025;2;0;87,905523798;Llanos Orinoquía;ingresos_totales_reales;101,55917484908332;False
+2025-03-01;2025;3;0;94,93431862;Llanos Orinoquía;ingresos_totales_reales;101,18779124408331;False
+2025-04-01;2025;4;0;97,886925367;Llanos Orinoquía;ingresos_totales_reales;101,69799014866663;False
+2025-05-01;2025;5;0;93,097539466;Llanos Orinoquía;ingresos_totales_reales;101,75980786033334;False
+2025-06-01;2025;6;0;103,13067729;Llanos Orinoquía;ingresos_totales_reales;102,07465750125;False
+2025-07-01;2025;7;0;104,77175937;Llanos Orinoquía;ingresos_totales_reales;102,74796153933332;False
+2025-08-01;2025;8;0;104,1975248;Llanos Orinoquía;ingresos_totales_reales;103,307020302;False
+2025-09-01;2025;9;0;98,771258565;Llanos Orinoquía;ingresos_totales_reales;103,635362433;False
+2025-10-01;2025;10;0;107,56384009;Llanos Orinoquía;ingresos_totales_reales;103,1631389405;False
+2025-11-01;2025;11;0;101,57476936;Llanos Orinoquía;ingresos_totales_reales;102,39672829716666;False
+2025-12-01;2025;12;0;123,91803272;Llanos Orinoquía;ingresos_totales_reales;102,89286332133334;False
+2026-01-01;2026;1;0;109,0985789;Llanos Orinoquía;ingresos_totales_reales;102,23756236216668;False
+2026-02-01;2026;2;0;82,086631314;Llanos Orinoquía;ingresos_totales_reales;101,75265465516668;False
+2026-03-01;2026;3;0;97,705662404;Llanos Orinoquía;ingresos_totales_reales;101,9835999705;False
+2026-04-01;2026;4;0;97,153922616;Llanos Orinoquía;ingresos_totales_reales;101,92251640791666;False
+2026-05-01;2026;5;0;96,52518989;Llanos Orinoquía;ingresos_totales_reales;102,20815394325;False
+2026-06-01;2026;6;0;96,651997538;Llanos Orinoquía;ingresos_totales_reales;101,66826396391666;False
+2026-07-01;2026;7;0;101,54055485;Llanos Orinoquía;ingresos_totales_reales;101,39899692058331;False
+2026-08-01;2026;8;0;99,789754258;Llanos Orinoquía;ingresos_totales_reales;101,03168270875;False
+2019-01-01;2019;1;0;79,697126925;Pacífico;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;86,164207359;Pacífico;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;91,271088577;Pacífico;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;87,497048447;Pacífico;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;100,22149303;Pacífico;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;98,301760904;Pacífico;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;102,68054745;Pacífico;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;113,03477676;Pacífico;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;109,15278076;Pacífico;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;109,28949618;Pacífico;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;110,27639613;Pacífico;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;112,41327748;Pacífico;ingresos_totales_reales;100,00000000016666;False
+2020-01-01;2020;1;0;87,142252911;Pacífico;ingresos_totales_reales;100,62042716566668;False
+2020-02-01;2020;2;0;92,680462199;Pacífico;ingresos_totales_reales;101,16344840233334;False
+2020-03-01;2020;3;1;52,80036016;Pacífico;ingresos_totales_reales;97,95755436758331;True
+2020-04-01;2020;4;1;4,1234359049;Pacífico;ingresos_totales_reales;91,00975332240834;True
+2020-05-01;2020;5;1;6,3915637082;Pacífico;ingresos_totales_reales;83,19059254559166;True
+2020-06-01;2020;6;1;8,3635302011;Pacífico;ingresos_totales_reales;75,69573998701667;True
+2020-07-01;2020;7;1;12,639084403;Pacífico;ingresos_totales_reales;68,1922847331;True
+2020-08-01;2020;8;1;15,214098442;Pacífico;ingresos_totales_reales;60,04056153993333;True
+2020-09-01;2020;9;1;29,316747172;Pacífico;ingresos_totales_reales;53,387558740933336;True
+2020-10-01;2020;10;1;44,819001086;Pacífico;ingresos_totales_reales;48,0150174831;True
+2020-11-01;2020;11;1;58,153528243;Pacífico;ingresos_totales_reales;43,67144515918333;True
+2020-12-01;2020;12;1;62,451645397;Pacífico;ingresos_totales_reales;39,50797581893333;True
+2021-01-01;2021;1;1;44,138268139;Pacífico;ingresos_totales_reales;35,92431042126667;True
+2021-02-01;2021;2;1;48,025407588;Pacífico;ingresos_totales_reales;32,20305587035;True
+2021-03-01;2021;3;1;65,989746531;Pacífico;ingresos_totales_reales;33,30217140126667;True
+2021-04-01;2021;4;1;58,389598158;Pacífico;ingresos_totales_reales;37,824351589025;True
+2021-05-01;2021;5;1;38,625650019;Pacífico;ingresos_totales_reales;40,51052544825833;True
+2021-06-01;2021;6;1;53,628662903;Pacífico;ingresos_totales_reales;44,28261984008333;True
+2021-07-01;2021;7;1;73,717019707;Pacífico;ingresos_totales_reales;49,37244778208333;True
+2021-08-01;2021;8;1;88,4957429;Pacífico;ingresos_totales_reales;55,47925148691667;True
+2021-09-01;2021;9;1;93,134284111;Pacífico;ingresos_totales_reales;60,79737956516667;True
+2021-10-01;2021;10;1;96,365585013;Pacífico;ingresos_totales_reales;65,09292822575;True
+2021-11-01;2021;11;1;121,11655269;Pacífico;ingresos_totales_reales;70,33984692966666;True
+2021-12-01;2021;12;1;120,54819655;Pacífico;ingresos_totales_reales;75,18122619241667;True
+2022-01-01;2022;1;0;74,060512957;Pacífico;ingresos_totales_reales;77,67474659391667;True
+2022-02-01;2022;2;0;77,016678866;Pacífico;ingresos_totales_reales;80,09068586708334;True
+2022-03-01;2022;3;0;91,668999822;Pacífico;ingresos_totales_reales;82,23062364133334;True
+2022-04-01;2022;4;0;90,829382216;Pacífico;ingresos_totales_reales;84,9339389795;True
+2022-05-01;2022;5;0;92,319961364;Pacífico;ingresos_totales_reales;89,40846492491666;True
+2022-06-01;2022;6;0;86,186952374;Pacífico;ingresos_totales_reales;92,12165571416666;True
+2022-07-01;2022;7;0;117,69653731;Pacífico;ingresos_totales_reales;95,78661551441668;True
+2022-08-01;2022;8;0;119,88771506;Pacífico;ingresos_totales_reales;98,40261319441665;True
+2022-09-01;2022;9;0;108,05272087;Pacífico;ingresos_totales_reales;99,64581625766664;True
+2022-10-01;2022;10;0;112,64094085;Pacífico;ingresos_totales_reales;101,00209591075;False
+2022-11-01;2022;11;0;104,49260732;Pacífico;ingresos_totales_reales;99,61676712991664;True
+2022-12-01;2022;12;0;116,39371261;Pacífico;ingresos_totales_reales;99,27056013491666;True
+2023-01-01;2023;1;0;83,374795434;Pacífico;ingresos_totales_reales;100,04675034133334;False
+2023-02-01;2023;2;0;76,159780756;Pacífico;ingresos_totales_reales;99,9753421655;True
+2023-03-01;2023;3;0;89,772233743;Pacífico;ingresos_totales_reales;99,81727832558332;True
+2023-04-01;2023;4;0;81,350599486;Pacífico;ingresos_totales_reales;99,02737976475;True
+2023-05-01;2023;5;0;89,49141537;Pacífico;ingresos_totales_reales;98,79166759858336;True
+2023-06-01;2023;6;0;84,922698162;Pacífico;ingresos_totales_reales;98,68631308091666;True
+2023-07-01;2023;7;0;90,526317535;Pacífico;ingresos_totales_reales;96,42212809966666;True
+2023-08-01;2023;8;0;92,795232821;Pacífico;ingresos_totales_reales;94,16442124641668;True
+2023-09-01;2023;9;0;91,531064133;Pacífico;ingresos_totales_reales;92,78761651833332;True
+2023-10-01;2023;10;0;93,02679399;Pacífico;ingresos_totales_reales;91,15310428;True
+2023-11-01;2023;11;0;103,86563924;Pacífico;ingresos_totales_reales;91,10085694;True
+2023-12-01;2023;12;0;101,784298;Pacífico;ingresos_totales_reales;89,8834057225;True
+2024-01-01;2024;1;0;70,508561854;Pacífico;ingresos_totales_reales;88,81121959083333;True
+2024-02-01;2024;2;0;80,519320349;Pacífico;ingresos_totales_reales;89,17451455691668;True
+2024-03-01;2024;3;0;89,556177577;Pacífico;ingresos_totales_reales;89,15650987641668;True
+2024-04-01;2024;4;0;81,40324953;Pacífico;ingresos_totales_reales;89,16089738008334;True
+2024-05-01;2024;5;0;82,178196811;Pacífico;ingresos_totales_reales;88,55146250016666;True
+2024-06-01;2024;6;0;81,839842586;Pacífico;ingresos_totales_reales;88,29455786883334;True
+2024-07-01;2024;7;0;84,207454826;Pacífico;ingresos_totales_reales;87,76798597641665;True
+2024-08-01;2024;8;0;95,939386926;Pacífico;ingresos_totales_reales;88,0299988185;True
+2024-09-01;2024;9;0;95,036419551;Pacífico;ingresos_totales_reales;88,32211176999999;True
+2024-10-01;2024;10;0;154,55151494;Pacífico;ingresos_totales_reales;93,44917184916666;True
+2024-11-01;2024;11;0;107,33777878;Pacífico;ingresos_totales_reales;93,73851681083336;True
+2024-12-01;2024;12;0;98,439199445;Pacífico;ingresos_totales_reales;93,45975859791668;True
+2025-01-01;2025;1;0;70,430003907;Pacífico;ingresos_totales_reales;93,45321210233334;True
+2025-02-01;2025;2;0;72,046583448;Pacífico;ingresos_totales_reales;92,74715069391668;True
+2025-03-01;2025;3;0;79,044034335;Pacífico;ingresos_totales_reales;91,87113875708332;True
+2025-04-01;2025;4;0;74,668317437;Pacífico;ingresos_totales_reales;91,309894416;True
+2025-05-01;2025;5;0;84,178845794;Pacífico;ingresos_totales_reales;91,47661516458334;True
+2025-06-01;2025;6;0;82,841294708;Pacífico;ingresos_totales_reales;91,56006950808334;True
+2025-07-01;2025;7;0;92,709753181;Pacífico;ingresos_totales_reales;92,268594371;True
+2025-08-01;2025;8;0;95,819877719;Pacífico;ingresos_totales_reales;92,25863527041666;True
+2025-09-01;2025;9;0;86,729314483;Pacífico;ingresos_totales_reales;91,56637651475;True
+2025-10-01;2025;10;0;103,62992183;Pacífico;ingresos_totales_reales;87,32291042225;True
+2025-11-01;2025;11;0;97,057386503;Pacífico;ingresos_totales_reales;86,46621106583335;True
+2025-12-01;2025;12;0;100,4337686;Pacífico;ingresos_totales_reales;86,63242516208334;True
+2026-01-01;2026;1;0;65,754204332;Pacífico;ingresos_totales_reales;86,24277519750001;True
+2026-02-01;2026;2;0;76,943916152;Pacífico;ingresos_totales_reales;86,65088625616666;True
+2026-03-01;2026;3;0;77,814735;Pacífico;ingresos_totales_reales;86,54844464491667;True
+2026-04-01;2026;4;0;76,10221041;Pacífico;ingresos_totales_reales;86,667935726;True
+2026-05-01;2026;5;0;73,494548951;Pacífico;ingresos_totales_reales;85,77757765575;True
+2026-06-01;2026;6;0;70,587576909;Pacífico;ingresos_totales_reales;84,75643450583333;True
+2026-07-01;2026;7;0;82,658082207;Pacífico;ingresos_totales_reales;83,918795258;True
+2026-08-01;2026;8;0;70,146236408;Pacífico;ingresos_totales_reales;81,77932514875;True
+2019-01-01;2019;1;0;112,87550746;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;89,042727457;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;95,529154509;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;91,543510265;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;90,604643608;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;99,976077124;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;102,26004373;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;102,58912841;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;100,32437335;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;101,59356149;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;101,15163427;San Andrés y Providencia;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;112,50963833;San Andrés y Providencia;ingresos_totales_reales;100,00000000025;False
+2020-01-01;2020;1;0;115,02290162;San Andrés y Providencia;ingresos_totales_reales;100,17894951358336;False
+2020-02-01;2020;2;0;98,324710072;San Andrés y Providencia;ingresos_totales_reales;100,95244806483332;False
+2020-03-01;2020;3;1;64,745736674;San Andrés y Providencia;ingresos_totales_reales;98,38716324525;True
+2020-04-01;2020;4;1;0,0;San Andrés y Providencia;ingresos_totales_reales;90,75853738983336;True
+2020-05-01;2020;5;1;0,0;San Andrés y Providencia;ingresos_totales_reales;83,2081504225;True
+2020-06-01;2020;6;1;0,0;San Andrés y Providencia;ingresos_totales_reales;74,87681066216666;True
+2020-07-01;2020;7;1;0,0;San Andrés y Providencia;ingresos_totales_reales;66,35514035133333;True
+2020-08-01;2020;8;1;0,0074864222;San Andrés y Providencia;ingresos_totales_reales;57,80667018568334;True
+2020-09-01;2020;9;1;0,0022379198;San Andrés y Providencia;ingresos_totales_reales;49,44649223316667;True
+2020-10-01;2020;10;1;13,022182164;San Andrés y Providencia;ingresos_totales_reales;42,065543956;True
+2020-11-01;2020;11;1;24,159198852;San Andrés y Providencia;ingresos_totales_reales;35,64950767116667;True
+2020-12-01;2020;12;1;45,159170596;San Andrés y Providencia;ingresos_totales_reales;30,03696869333333;True
+2021-01-01;2021;1;1;58,293599049;San Andrés y Providencia;ingresos_totales_reales;25,309526812416667;True
+2021-02-01;2021;2;1;54,616460705;San Andrés y Providencia;ingresos_totales_reales;21,6671726985;True
+2021-03-01;2021;3;1;67,825881469;San Andrés y Providencia;ingresos_totales_reales;21,923851431416665;True
+2021-04-01;2021;4;1;64,929172122;San Andrés y Providencia;ingresos_totales_reales;27,334615774916667;True
+2021-05-01;2021;5;1;65,342110019;San Andrés y Providencia;ingresos_totales_reales;32,77979160983333;True
+2021-06-01;2021;6;1;85,714966946;San Andrés y Providencia;ingresos_totales_reales;39,922705522;True
+2021-07-01;2021;7;1;97,394925091;San Andrés y Providencia;ingresos_totales_reales;48,038949279583335;True
+2021-08-01;2021;8;1;96,203228712;San Andrés y Providencia;ingresos_totales_reales;56,05526113706666;True
+2021-09-01;2021;9;1;92,017277273;San Andrés y Providencia;ingresos_totales_reales;63,72318108316666;True
+2021-10-01;2021;10;1;99,35321089;San Andrés y Providencia;ingresos_totales_reales;70,91743347699999;True
+2021-11-01;2021;11;1;102,29881975;San Andrés y Providencia;ingresos_totales_reales;77,42906855183334;True
+2021-12-01;2021;12;1;112,23236106;San Andrés y Providencia;ingresos_totales_reales;83,0185010905;True
+2022-01-01;2022;1;0;117,79846369;San Andrés y Providencia;ingresos_totales_reales;87,97723981058334;True
+2022-02-01;2022;2;0;95,806878433;San Andrés y Providencia;ingresos_totales_reales;91,40977462125;True
+2022-03-01;2022;3;0;98,87315109;San Andrés y Providencia;ingresos_totales_reales;93,99704708966668;True
+2022-04-01;2022;4;0;92,967366041;San Andrés y Providencia;ingresos_totales_reales;96,33356324958334;True
+2022-05-01;2022;5;0;84,475614564;San Andrés y Providencia;ingresos_totales_reales;97,92802196166669;True
+2022-06-01;2022;6;0;91,517336532;San Andrés y Providencia;ingresos_totales_reales;98,4115527605;True
+2022-07-01;2022;7;0;99,40245359;San Andrés y Providencia;ingresos_totales_reales;98,57884680208332;True
+2022-08-01;2022;8;0;93,175289648;San Andrés y Providencia;ingresos_totales_reales;98,32651854675;True
+2022-09-01;2022;9;0;90,574108989;San Andrés y Providencia;ingresos_totales_reales;98,20625452308332;True
+2022-10-01;2022;10;0;87,071210477;San Andrés y Providencia;ingresos_totales_reales;97,18275448866666;True
+2022-11-01;2022;11;0;86,560252029;San Andrés y Providencia;ingresos_totales_reales;95,87120717858332;True
+2022-12-01;2022;12;0;97,8357313;San Andrés y Providencia;ingresos_totales_reales;94,67148803191668;True
+2023-01-01;2023;1;0;100,95948866;San Andrés y Providencia;ingresos_totales_reales;93,26824011275;True
+2023-02-01;2023;2;0;75,16475495;San Andrés y Providencia;ingresos_totales_reales;91,54806315583332;True
+2023-03-01;2023;3;0;66,397398068;San Andrés y Providencia;ingresos_totales_reales;88,841750404;True
+2023-04-01;2023;4;0;52,868479422;San Andrés y Providencia;ingresos_totales_reales;85,50017651908333;True
+2023-05-01;2023;5;0;57,253547558;San Andrés y Providencia;ingresos_totales_reales;83,23167093525;True
+2023-06-01;2023;6;0;63,0965181;San Andrés y Providencia;ingresos_totales_reales;80,86326939925;True
+2023-07-01;2023;7;0;76,951325429;San Andrés y Providencia;ingresos_totales_reales;78,9923420525;True
+2023-08-01;2023;8;0;71,572025255;San Andrés y Providencia;ingresos_totales_reales;77,19207001975;True
+2023-09-01;2023;9;0;55,425656836;San Andrés y Providencia;ingresos_totales_reales;74,26303234033334;True
+2023-10-01;2023;10;0;56,956130968;San Andrés y Providencia;ingresos_totales_reales;71,75344238125;True
+2023-11-01;2023;11;0;64,841781563;San Andrés y Providencia;ingresos_totales_reales;69,94356984241666;True
+2023-12-01;2023;12;0;85,273469992;San Andrés y Providencia;ingresos_totales_reales;68,89671473341666;True
+2024-01-01;2024;1;0;89,646094329;San Andrés y Providencia;ingresos_totales_reales;67,95393187250001;True
+2024-02-01;2024;2;0;69,576770518;San Andrés y Providencia;ingresos_totales_reales;67,48826650316667;True
+2024-03-01;2024;3;0;70,839195821;San Andrés y Providencia;ingresos_totales_reales;67,85841631591667;True
+2024-04-01;2024;4;0;58,131635879;San Andrés y Providencia;ingresos_totales_reales;68,29701268733332;True
+2024-05-01;2024;5;0;61,308306344;San Andrés y Providencia;ingresos_totales_reales;68,63490925283334;True
+2024-06-01;2024;6;0;70,093968004;San Andrés y Providencia;ingresos_totales_reales;69,21803007816668;True
+2024-07-01;2024;7;0;79,076765085;San Andrés y Providencia;ingresos_totales_reales;69,3951500495;True
+2024-08-01;2024;8;0;75,923382597;San Andrés y Providencia;ingresos_totales_reales;69,75776316133333;True
+2024-09-01;2024;9;0;66,299386915;San Andrés y Providencia;ingresos_totales_reales;70,66390733458333;True
+2024-10-01;2024;10;0;71,634678497;San Andrés y Providencia;ingresos_totales_reales;71,88711962866667;True
+2024-11-01;2024;11;0;67,698607753;San Andrés y Providencia;ingresos_totales_reales;72,12518847783333;True
+2024-12-01;2024;12;0;87,247140065;San Andrés y Providencia;ingresos_totales_reales;72,28966098391668;True
+2025-01-01;2025;1;0;93,284582025;San Andrés y Providencia;ingresos_totales_reales;72,59286829191667;True
+2025-02-01;2025;2;0;72,823015864;San Andrés y Providencia;ingresos_totales_reales;72,86338873741667;True
+2025-03-01;2025;3;0;69,494042238;San Andrés y Providencia;ingresos_totales_reales;72,75129260550001;True
+2025-04-01;2025;4;0;65,156980221;San Andrés y Providencia;ingresos_totales_reales;73,33673796733333;True
+2025-05-01;2025;5;0;63,013878086;San Andrés y Providencia;ingresos_totales_reales;73,47886894583334;True
+2025-06-01;2025;6;0;67,105113326;San Andrés y Providencia;ingresos_totales_reales;73,22979772266667;True
+2025-07-01;2025;7;0;76,485081542;San Andrés y Providencia;ingresos_totales_reales;73,01382409408333;True
+2025-08-01;2025;8;0;71,349898571;San Andrés y Providencia;ingresos_totales_reales;72,63270042525001;True
+2025-09-01;2025;9;0;62,749592548;San Andrés y Providencia;ingresos_totales_reales;72,336884228;True
+2025-10-01;2025;10;0;63,882023008;San Andrés y Providencia;ingresos_totales_reales;71,69082960391667;True
+2025-11-01;2025;11;0;63,35738768;San Andrés y Providencia;ingresos_totales_reales;71,3290612645;True
+2025-12-01;2025;12;0;79,598092566;San Andrés y Providencia;ingresos_totales_reales;70,69164063958333;True
+2026-01-01;2026;1;0;85,536727787;San Andrés y Providencia;ingresos_totales_reales;70,04598611975;True
+2026-02-01;2026;2;0;66,422733616;San Andrés y Providencia;ingresos_totales_reales;69,51262926575;True
+2026-03-01;2026;3;0;69,377801901;San Andrés y Providencia;ingresos_totales_reales;69,50294257099999;True
+2026-04-01;2026;4;0;60,094893933;San Andrés y Providencia;ingresos_totales_reales;69,081102047;True
+2026-05-01;2026;5;0;60,416231137;San Andrés y Providencia;ingresos_totales_reales;68,86463146791667;True
+2026-06-01;2026;6;0;64,807896514;San Andrés y Providencia;ingresos_totales_reales;68,67319673358334;True
+2026-07-01;2026;7;0;70,072326302;San Andrés y Providencia;ingresos_totales_reales;68,13880046358334;True
+2026-08-01;2026;8;0;63,782876042;San Andrés y Providencia;ingresos_totales_reales;67,50821525283334;True
+2019-01-01;2019;1;0;82,17778575;Santanderes;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;84,396336324;Santanderes;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;90,425801394;Santanderes;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;93,028151807;Santanderes;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;91,206357483;Santanderes;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;102,2628994;Santanderes;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;99,166473571;Santanderes;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;108,47370211;Santanderes;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;108,52746777;Santanderes;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;110,32694997;Santanderes;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;112,20190934;Santanderes;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;117,80616509;Santanderes;ingresos_totales_reales;100,00000000075;False
+2020-01-01;2020;1;0;92,872203576;Santanderes;ingresos_totales_reales;100,89120148625;False
+2020-02-01;2020;2;0;88,332604123;Santanderes;ingresos_totales_reales;101,21922380283333;False
+2020-03-01;2020;3;1;53,78237826;Santanderes;ingresos_totales_reales;98,16560520833332;True
+2020-04-01;2020;4;1;6,0785202326;Santanderes;ingresos_totales_reales;90,91980257713334;True
+2020-05-01;2020;5;1;6,3237491021;Santanderes;ingresos_totales_reales;83,846251878725;True
+2020-06-01;2020;6;1;11,376826849;Santanderes;ingresos_totales_reales;76,27241249947501;True
+2020-07-01;2020;7;1;15,570173049;Santanderes;ingresos_totales_reales;69,30605412264167;True
+2020-08-01;2020;8;1;18,775913264;Santanderes;ingresos_totales_reales;61,831238385475;True
+2020-09-01;2020;9;1;36,192848985;Santanderes;ingresos_totales_reales;55,803353486724994;True
+2020-10-01;2020;10;1;56,107631503;Santanderes;ingresos_totales_reales;51,28507694780833;True
+2020-11-01;2020;11;1;68,299032771;Santanderes;ingresos_totales_reales;47,62650390039167;True
+2020-12-01;2020;12;1;75,0676462;Santanderes;ingresos_totales_reales;44,06496065955833;True
+2021-01-01;2021;1;1;67,855986786;Santanderes;ingresos_totales_reales;41,98027592705833;True
+2021-02-01;2021;2;1;62,709171488;Santanderes;ingresos_totales_reales;39,84498987414167;True
+2021-03-01;2021;3;1;79,319620413;Santanderes;ingresos_totales_reales;41,97309338689167;True
+2021-04-01;2021;4;1;72,51641296;Santanderes;ingresos_totales_reales;47,50958444750833;True
+2021-05-01;2021;5;1;61,65360766;Santanderes;ingresos_totales_reales;52,120405994;True
+2021-06-01;2021;6;1;75,83093468;Santanderes;ingresos_totales_reales;57,49158164658333;True
+2021-07-01;2021;7;1;89,63677987;Santanderes;ingresos_totales_reales;63,66379888166667;True
+2021-08-01;2021;8;1;100,53111564;Santanderes;ingresos_totales_reales;70,476732413;True
+2021-09-01;2021;9;1;104,47695743;Santanderes;ingresos_totales_reales;76,16707478341667;True
+2021-10-01;2021;10;1;122,0206876;Santanderes;ingresos_totales_reales;81,65982945816667;True
+2021-11-01;2021;11;1;119,37484962;Santanderes;ingresos_totales_reales;85,91614752891667;True
+2021-12-01;2021;12;1;133,76284278;Santanderes;ingresos_totales_reales;90,80741391058332;True
+2022-01-01;2022;1;0;102,86524502;Santanderes;ingresos_totales_reales;93,72485209675;True
+2022-02-01;2022;2;0;89,631055244;Santanderes;ingresos_totales_reales;95,96834240975;True
+2022-03-01;2022;3;0;105,79321968;Santanderes;ingresos_totales_reales;98,174475682;True
+2022-04-01;2022;4;0;110,36932093;Santanderes;ingresos_totales_reales;101,3288846795;False
+2022-05-01;2022;5;0;106,36096012;Santanderes;ingresos_totales_reales;105,0544973845;False
+2022-06-01;2022;6;0;110,23019424;Santanderes;ingresos_totales_reales;107,92110234783333;False
+2022-07-01;2022;7;0;120,70384307;Santanderes;ingresos_totales_reales;110,51002428116668;False
+2022-08-01;2022;8;0;115,67070024;Santanderes;ingresos_totales_reales;111,77165633116664;False
+2022-09-01;2022;9;0;112,30154844;Santanderes;ingresos_totales_reales;112,423705582;False
+2022-10-01;2022;10;0;120,10992297;Santanderes;ingresos_totales_reales;112,26447519616669;False
+2022-11-01;2022;11;0;120,9638002;Santanderes;ingresos_totales_reales;112,3968877445;False
+2022-12-01;2022;12;0;131,42151414;Santanderes;ingresos_totales_reales;112,2017770245;False
+2023-01-01;2023;1;0;96,441745586;Santanderes;ingresos_totales_reales;111,666485405;False
+2023-02-01;2023;2;0;86,212556111;Santanderes;ingresos_totales_reales;111,38161047725;False
+2023-03-01;2023;3;0;94,634390733;Santanderes;ingresos_totales_reales;110,451708065;False
+2023-04-01;2023;4;0;91,377363387;Santanderes;ingresos_totales_reales;108,86904493641669;False
+2023-05-01;2023;5;0;98,358622009;Santanderes;ingresos_totales_reales;108,20218342716667;False
+2023-06-01;2023;6;0;96,306904583;Santanderes;ingresos_totales_reales;107,04190928908334;False
+2023-07-01;2023;7;0;99,878433243;Santanderes;ingresos_totales_reales;105,30645847016666;False
+2023-08-01;2023;8;0;101,15239768;Santanderes;ingresos_totales_reales;104,0965999235;False
+2023-09-01;2023;9;0;107,22341678;Santanderes;ingresos_totales_reales;103,67342228516668;False
+2023-10-01;2023;10;0;99,824493987;Santanderes;ingresos_totales_reales;101,98296986991666;False
+2023-11-01;2023;11;0;110,74715487;Santanderes;ingresos_totales_reales;101,13158275908334;False
+2023-12-01;2023;12;0;119,15620798;Santanderes;ingresos_totales_reales;100,10947391241666;False
+2024-01-01;2024;1;0;83,957213951;Santanderes;ingresos_totales_reales;99,06909627616666;True
+2024-02-01;2024;2;0;81,877981997;Santanderes;ingresos_totales_reales;98,70788176666667;True
+2024-03-01;2024;3;0;93,046526878;Santanderes;ingresos_totales_reales;98,57555977875;True
+2024-04-01;2024;4;0;87,66950942;Santanderes;ingresos_totales_reales;98,26657194816669;True
+2024-05-01;2024;5;0;89,408511627;Santanderes;ingresos_totales_reales;97,52072941633334;True
+2024-06-01;2024;6;0;95,271316514;Santanderes;ingresos_totales_reales;97,43443041058332;True
+2024-07-01;2024;7;0;88,038161864;Santanderes;ingresos_totales_reales;96,447741129;True
+2024-08-01;2024;8;0;97,997248782;Santanderes;ingresos_totales_reales;96,18481205416668;True
+2024-09-01;2024;9;0;96,789430006;Santanderes;ingresos_totales_reales;95,31531315633336;True
+2024-10-01;2024;10;0;109,04160261;Santanderes;ingresos_totales_reales;96,08340554158332;True
+2024-11-01;2024;11;0;109,75273091;Santanderes;ingresos_totales_reales;96,00053687825;True
+2024-12-01;2024;12;0;125,80122497;Santanderes;ingresos_totales_reales;96,55428829408332;True
+2025-01-01;2025;1;0;81,597149334;Santanderes;ingresos_totales_reales;96,35761624266668;True
+2025-02-01;2025;2;0;76,801846763;Santanderes;ingresos_totales_reales;95,93460497316666;True
+2025-03-01;2025;3;0;89,335964723;Santanderes;ingresos_totales_reales;95,62539146025;True
+2025-04-01;2025;4;0;80,208797928;Santanderes;ingresos_totales_reales;95,00366550258332;True
+2025-05-01;2025;5;0;89,711568743;Santanderes;ingresos_totales_reales;95,02892026225;True
+2025-06-01;2025;6;0;90,224675517;Santanderes;ingresos_totales_reales;94,60836684583334;True
+2025-07-01;2025;7;0;92,468083884;Santanderes;ingresos_totales_reales;94,97752701416664;True
+2025-08-01;2025;8;0;97,008584167;Santanderes;ingresos_totales_reales;94,89513829625;True
+2025-09-01;2025;9;0;97,515054855;Santanderes;ingresos_totales_reales;94,95560703366664;True
+2025-10-01;2025;10;0;108,68344978;Santanderes;ingresos_totales_reales;94,9257609645;True
+2025-11-01;2025;11;0;107,17806125;Santanderes;ingresos_totales_reales;94,71120515949998;True
+2025-12-01;2025;12;0;114,28944786;Santanderes;ingresos_totales_reales;93,75189040033332;True
+2026-01-01;2026;1;0;79,647583328;Santanderes;ingresos_totales_reales;93,5894265665;True
+2026-02-01;2026;2;0;75,954865654;Santanderes;ingresos_totales_reales;93,51884480741666;True
+2026-03-01;2026;3;0;87,285449884;Santanderes;ingresos_totales_reales;93,34796857083334;True
+2026-04-01;2026;4;0;83,086909794;Santanderes;ingresos_totales_reales;93,58781122633332;True
+2026-05-01;2026;5;0;86,702645823;Santanderes;ingresos_totales_reales;93,33706764966666;True
+2026-06-01;2026;6;0;80,34038486;Santanderes;ingresos_totales_reales;92,51337676158334;True
+2026-07-01;2026;7;0;95,859897736;Santanderes;ingresos_totales_reales;92,79602791591668;True
+2026-08-01;2026;8;0;92,562165405;Santanderes;ingresos_totales_reales;92,42549301908332;True
+2019-01-01;2019;1;0;98,034136972;Total nacional;ingresos_totales_reales;;False
+2019-02-01;2019;2;0;89,316269226;Total nacional;ingresos_totales_reales;;False
+2019-03-01;2019;3;0;98,18174958;Total nacional;ingresos_totales_reales;;False
+2019-04-01;2019;4;0;90,61273842;Total nacional;ingresos_totales_reales;;False
+2019-05-01;2019;5;0;93,727053212;Total nacional;ingresos_totales_reales;;False
+2019-06-01;2019;6;0;94,555066334;Total nacional;ingresos_totales_reales;;False
+2019-07-01;2019;7;0;101,06123242;Total nacional;ingresos_totales_reales;;False
+2019-08-01;2019;8;0;107,19240483;Total nacional;ingresos_totales_reales;;False
+2019-09-01;2019;9;0;101,52669326;Total nacional;ingresos_totales_reales;;False
+2019-10-01;2019;10;0;102,63751153;Total nacional;ingresos_totales_reales;;False
+2019-11-01;2019;11;0;109,25503721;Total nacional;ingresos_totales_reales;;False
+2019-12-01;2019;12;0;113,90010701;Total nacional;ingresos_totales_reales;100,00000000033332;False
+2020-01-01;2020;1;0;106,13146578;Total nacional;ingresos_totales_reales;100,674777401;False
+2020-02-01;2020;2;0;98,66474215;Total nacional;ingresos_totales_reales;101,45381681133334;False
+2020-03-01;2020;3;1;53,779675332;Total nacional;ingresos_totales_reales;97,75364395733332;True
+2020-04-01;2020;4;1;4,5373344544;Total nacional;ingresos_totales_reales;90,58069362686666;True
+2020-05-01;2020;5;1;4,9762849204;Total nacional;ingresos_totales_reales;83,18479626923333;True
+2020-06-01;2020;6;1;6,670448907;Total nacional;ingresos_totales_reales;75,86107815031667;True
+2020-07-01;2020;7;1;8,1920878226;Total nacional;ingresos_totales_reales;68,12198276720001;True
+2020-08-01;2020;8;1;9,0904430785;Total nacional;ingresos_totales_reales;59,94681928790834;True
+2020-09-01;2020;9;1;17,054509421;Total nacional;ingresos_totales_reales;52,90747063465833;True
+2020-10-01;2020;10;1;36,312720842;Total nacional;ingresos_totales_reales;47,38040474399167;True
+2020-11-01;2020;11;1;45,313384234;Total nacional;ingresos_totales_reales;42,051933662658335;True
+2020-12-01;2020;12;1;57,849394476;Total nacional;ingresos_totales_reales;37,38104095149166;True
+2021-01-01;2021;1;1;57,702542221;Total nacional;ingresos_totales_reales;33,345297321575;True
+2021-02-01;2021;2;1;47,125225982;Total nacional;ingresos_totales_reales;29,05033764090833;True
+2021-03-01;2021;3;1;61,839973674;Total nacional;ingresos_totales_reales;29,72202916940833;True
+2021-04-01;2021;4;1;49,970997551;Total nacional;ingresos_totales_reales;33,50816776079167;True
+2021-05-01;2021;5;1;45,618342897;Total nacional;ingresos_totales_reales;36,895005925508336;True
+2021-06-01;2021;6;1;64,95741769;Total nacional;ingresos_totales_reales;41,75225332409167;True
+2021-07-01;2021;7;1;80,990219067;Total nacional;ingresos_totales_reales;47,81876426112501;True
+2021-08-01;2021;8;1;84,224420455;Total nacional;ingresos_totales_reales;54,0799290425;True
+2021-09-01;2021;9;1;84,033362155;Total nacional;ingresos_totales_reales;59,66150010366667;True
+2021-10-01;2021;10;1;99,481761745;Total nacional;ingresos_totales_reales;64,92558684558334;True
+2021-11-01;2021;11;1;105,19405832;Total nacional;ingresos_totales_reales;69,91564301941666;True
+2021-12-01;2021;12;1;117,37358186;Total nacional;ingresos_totales_reales;74,87599196808334;True
+2022-01-01;2022;1;0;103,72845315;Total nacional;ingresos_totales_reales;78,7114845455;True
+2022-02-01;2022;2;0;87,366552906;Total nacional;ingresos_totales_reales;82,06492845583334;True
+2022-03-01;2022;3;0;104,38853799;Total nacional;ingresos_totales_reales;85,61064214883334;True
+2022-04-01;2022;4;0;104,64495911;Total nacional;ingresos_totales_reales;90,16680561208334;True
+2022-05-01;2022;5;0;97,363627033;Total nacional;ingresos_totales_reales;94,47891262341666;True
+2022-06-01;2022;6;0;102,37307424;Total nacional;ingresos_totales_reales;97,59688400258334;True
+2022-07-01;2022;7;0;118,5364442;Total nacional;ingresos_totales_reales;100,72573609700002;False
+2022-08-01;2022;8;0;115,00481136;Total nacional;ingresos_totales_reales;103,29076867241666;False
+2022-09-01;2022;9;0;110,31767812;Total nacional;ingresos_totales_reales;105,48112833616666;False
+2022-10-01;2022;10;0;114,83883838;Total nacional;ingresos_totales_reales;106,76088472241666;False
+2022-11-01;2022;11;0;114,84171845;Total nacional;ingresos_totales_reales;107,56485639991666;False
+2022-12-01;2022;12;0;123,28449995;Total nacional;ingresos_totales_reales;108,05743290741668;False
+2023-01-01;2023;1;0;112,94678604;Total nacional;ingresos_totales_reales;108,82562731491667;False
+2023-02-01;2023;2;0;100,8981426;Total nacional;ingresos_totales_reales;109,95325978941666;False
+2023-03-01;2023;3;0;107,30581471;Total nacional;ingresos_totales_reales;110,19636618275;False
+2023-04-01;2023;4;0;95,159368143;Total nacional;ingresos_totales_reales;109,40590026883336;False
+2023-05-01;2023;5;0;95,365303068;Total nacional;ingresos_totales_reales;109,23937327175;False
+2023-06-01;2023;6;0;99,473111951;Total nacional;ingresos_totales_reales;108,99770974766666;False
+2023-07-01;2023;7;0;108,47476893;Total nacional;ingresos_totales_reales;108,1592368085;False
+2023-08-01;2023;8;0;107,93229561;Total nacional;ingresos_totales_reales;107,569860496;False
+2023-09-01;2023;9;0;97,47425429;Total nacional;ingresos_totales_reales;106,49957517683332;False
+2023-10-01;2023;10;0;97,431219983;Total nacional;ingresos_totales_reales;105,04894031041668;False
+2023-11-01;2023;11;0;111,01019511;Total nacional;ingresos_totales_reales;104,72964669875;False
+2023-12-01;2023;12;0;114,07175134;Total nacional;ingresos_totales_reales;103,96191764791666;False
+2024-01-01;2024;1;0;101,10420101;Total nacional;ingresos_totales_reales;102,97503556208332;False
+2024-02-01;2024;2;0;96,142372114;Total nacional;ingresos_totales_reales;102,57872135491668;False
+2024-03-01;2024;3;0;101,54233402;Total nacional;ingresos_totales_reales;102,09843129741668;False
+2024-04-01;2024;4;0;90,105228967;Total nacional;ingresos_totales_reales;101,67725303275;False
+2024-05-01;2024;5;0;91,208092465;Total nacional;ingresos_totales_reales;101,33081881583335;False
+2024-06-01;2024;6;0;96,304794292;Total nacional;ingresos_totales_reales;101,06679234425;False
+2024-07-01;2024;7;0;100,13357568;Total nacional;ingresos_totales_reales;100,37169290675;False
+2024-08-01;2024;8;0;105,37877263;Total nacional;ingresos_totales_reales;100,15889932508333;False
+2024-09-01;2024;9;0;97,200950591;Total nacional;ingresos_totales_reales;100,13612401683334;False
+2024-10-01;2024;10;0;103,73024088;Total nacional;ingresos_totales_reales;100,66104242491669;False
+2024-11-01;2024;11;0;108,82210423;Total nacional;ingresos_totales_reales;100,47870151825;False
+2024-12-01;2024;12;0;111,18651362;Total nacional;ingresos_totales_reales;100,23826504158332;False
+2025-01-01;2025;1;0;102,4191329;Total nacional;ingresos_totales_reales;100,34784269908332;False
+2025-02-01;2025;2;0;92,020113078;Total nacional;ingresos_totales_reales;100,00432111275;False
+2025-03-01;2025;3;0;98,743460817;Total nacional;ingresos_totales_reales;99,77108167916668;True
+2025-04-01;2025;4;0;88,662712894;Total nacional;ingresos_totales_reales;99,65087200641666;True
+2025-05-01;2025;5;0;90,196053662;Total nacional;ingresos_totales_reales;99,5665354395;True
+2025-06-01;2025;6;0;92,319227749;Total nacional;ingresos_totales_reales;99,23440489425;True
+2025-07-01;2025;7;0;100,30120211;Total nacional;ingresos_totales_reales;99,24837376341668;True
+2025-08-01;2025;8;0;101,03445595;Total nacional;ingresos_totales_reales;98,88634737341664;True
+2025-09-01;2025;9;0;92,311192223;Total nacional;ingresos_totales_reales;98,47886750941666;True
+2025-10-01;2025;10;0;100,2279088;Total nacional;ingresos_totales_reales;98,18700650274998;True
+2025-11-01;2025;11;0;103,37242951;Total nacional;ingresos_totales_reales;97,73286694275;True
+2025-12-01;2025;12;0;107,59040739;Total nacional;ingresos_totales_reales;97,43319142358332;True
+2026-01-01;2026;1;0;98,233720993;Total nacional;ingresos_totales_reales;97,084407098;True
+2026-02-01;2026;2;0;87,300660174;Total nacional;ingresos_totales_reales;96,691119356;True
+2026-03-01;2026;3;0;93,42962976;Total nacional;ingresos_totales_reales;96,24830010125;True
+2026-04-01;2026;4;0;83,550586893;Total nacional;ingresos_totales_reales;95,82228960116667;True
+2026-05-01;2026;5;0;83,580826264;Total nacional;ingresos_totales_reales;95,27102065133334;True
+2026-06-01;2026;6;0;80,320979125;Total nacional;ingresos_totales_reales;94,27116659933333;True
+2026-07-01;2026;7;0;92,906271798;Total nacional;ingresos_totales_reales;93,65492240666669;True
+2026-08-01;2026;8;0;89,083265956;Total nacional;ingresos_totales_reales;92,65898990716666;True
