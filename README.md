@@ -1,3 +1,4 @@
+
 # Ocupación y rendimiento del sector hotelero en Colombia (2019 – ago 2026)
 
 Análisis de la Encuesta Mensual de Alojamiento (EMA) del DANE con SQL, Python y Power BI para responder tres preguntas de negocio del sector hotelero colombiano.
@@ -49,6 +50,12 @@ La ficha completa del caso (preguntas, método, hallazgos, conclusiones y recome
 
 SQL (SQLite: ventanas, LAG, promedios móviles), Python (pandas), Power BI, Git/GitHub.
 
+## Archivos principales del análisis
+
+- **Consultas SQL:** [01_estacionalidad.sql](sql/01_estacionalidad.sql), [02_recuperacion.sql](sql/02_recuperacion.sql) y [03_ocupacion_regiones.sql](sql/03_ocupacion_regiones.sql) (en [carpeta sql/](sql/)).
+- **Notebooks:** [01_limpieza_y_carga.ipynb](notebook/01_limpieza_y_carga.ipynb), [02_correr_sql.ipynb](notebook/02_correr_sql.ipynb) y [03_exportar_powerbi.ipynb](notebook/03_exportar_powerbi.ipynb).
+- **Dashboard Power BI:** [hoteles_colombia.pbix](data/dashboard/hoteles_colombia.pbix) y capturas en `docs/`.
+
 ## Estructura del repositorio
 
 ```text
@@ -69,10 +76,10 @@ colombia_hotel_occupancy_analysis/
 
 ## Cómo reproducirlo
 
-1. `notebook/01_limpieza_y_carga.ipynb`: lee el Excel del DANE, lo limpia y crea la base `sql/hotel.db`.
-2. `notebook/02_correr_sql.ipynb`: ejecuta las consultas de `sql/` (una por pregunta).
-3. `notebook/03_exportar_powerbi.ipynb`: genera los CSV de `data/power_bi/`.
-4. Abrir `data/dashboard/hoteles_colombia.pbix` (si se mueve el proyecto, actualizar las rutas de origen de los CSV ubicados en `data/power_bi/`).
+1. [notebook/01_limpieza_y_carga.ipynb](notebook/01_limpieza_y_carga.ipynb): lee el Excel del DANE, lo limpia y crea la base `sql/hotel.db`.
+2. [notebook/02_correr_sql.ipynb](notebook/02_correr_sql.ipynb): ejecuta las consultas de `sql/` (una por pregunta).
+3. [notebook/03_exportar_powerbi.ipynb](notebook/03_exportar_powerbi.ipynb): genera los CSV de `data/power_bi/`.
+4. Abrir [data/dashboard/hoteles_colombia.pbix](data/dashboard/hoteles_colombia.pbix) (si se mueve el proyecto, actualizar las rutas de origen de los CSV ubicados en `data/power_bi/`).
 
 ## Limitaciones
 
